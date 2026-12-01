@@ -4,6 +4,12 @@
 
 const SEARCH_INDEX = [
   {
+    title: "AUILabs: AUI Collaborative Virtual Science Complex",
+    category: "XR & Simulation",
+    url: "/projects/#auilabs",
+    keywords: "auilabs aui vr lab collaborative science complex godot openxr multiplayer chemistry mechanics calculus reverse engineering physics"
+  },
+  {
     title: "XRLab: Live WebXR & 3D Interactive Showroom",
     category: "XRLab",
     url: "/lab/",

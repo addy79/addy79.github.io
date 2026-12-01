@@ -37,7 +37,7 @@ Pioneer ROV is an autonomous and tethered underwater robotics vehicle engineered
 ## Control Architecture
 The robot maintains vertical equilibrium through a high-frequency discrete Kalman filter fusing accelerometer tilt angles with integrated gyroscope angular rates:
 
-`θ̂[k] = θ̂[k|k-1] + K_k · (z_k − H · θ̂[k|k-1])`
+<code class="readme-equation">θ̂[k] = θ̂[k|k-1] + K_k · (z_k − H · θ̂[k|k-1])</code>
 
 ### Cascaded PID Control Loop (200 Hz):
 1. **Inner Balance Loop (PD):** High-speed attitude recovery calculating corrective wheel torque from tilt error and angular velocity.
@@ -61,7 +61,7 @@ The robot maintains vertical equilibrium through a high-frequency discrete Kalma
 ## Kinematics & Trajectory Generation
 - **Analytical Inverse Kinematics:** Solves closed-form joint angles (θ₁, θ₂, θ₃) for any 3D Cartesian foot coordinate (x, y, z) relative to the hip shoulder frame.
 - **Bézier Curve Foot Gait:** Foot swing trajectories are generated via 12-point parametric Bézier curves:
-`B(t) = Σ C(n, i) · (1 − t)^(n−i) · t^i · P_i,  t ∈ [0, 1]`
+<code class="readme-equation">B(t) = Σ C(n, i) · (1 − t)^(n−i) · t^i · P_i,  t ∈ [0, 1]</code>
 Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic trotting.
 - **IMU Torso Stabilization:** Real-time roll/pitch attitude compensation using a complementary-filtered IMU to adjust body stance dynamically over uneven terrain.`
   },
@@ -91,9 +91,9 @@ Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic
 
 ## Kinematic Analysis
 - **Forward Kinematics:**
-  `x = L₁ cos(θ₁) + L₂ cos(θ₁ + θ₂)`
-  `y = L₁ sin(θ₁) + L₂ sin(θ₁ + θ₂)`
-  `z = d₃,   φ = θ₁ + θ₂ + θ₄`
+  <code class="readme-equation">x = L₁ cos(θ₁) + L₂ cos(θ₁ + θ₂)</code>
+  <code class="readme-equation">y = L₁ sin(θ₁) + L₂ sin(θ₁ + θ₂)</code>
+  <code class="readme-equation">z = d₃,   φ = θ₁ + θ₂ + θ₄</code>
 - **Inverse Kinematics:** Closed-form trigonometric solution determining shoulder and elbow angles with dual elbow-up / elbow-down posture branches.
 
 ## Mechanical Hardware
@@ -131,7 +131,7 @@ Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic
 ## Cyber-Physical Simulation Bridge
 - **Godot OpenXR Integration:** Streams 3D Cartesian tip coordinates to an OpenXR virtual spatial environment over low-latency UDP sockets (<2 ms loop time).
 - **Force Reflection Algorithm:** When the virtual stylus contacts a simulated surface, the physics engine computes penetration depth δ and surface normal n̂. The haptic controller reflects a proportional impedance restoring force:
-`F = −k · δ · n̂ − b · v`
+<code class="readme-equation">F = −k · δ · n̂ − b · v</code>
 - **Texture Emulation:** Modulates micro-sinusoidal torque perturbations to emulate surface roughness (sandpaper, metal, rubber, and glass).`
   },
 
@@ -147,7 +147,7 @@ Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic
 - **Overhead Machine Vision:** Industrial camera running OpenCV / TinyML color and geometric contour segmentation. Extracts object center-of-mass (X, Y) and orientation angle ψ.
 - **Conveyor Belt Synchronization:** Reads optical quadrature encoder interrupts from the moving conveyor belt drive shaft to predict workpiece pickup rendezvous points.
 - **Trajectory Planning:** Quintic polynomial motion curves guarantee continuous acceleration and jerk-free travel:
-`s(t) = a₀ + a₁t + a₂t² + a₃t³ + a₄t⁴ + a₅t⁵`
+<code class="readme-equation">s(t) = a₀ + a₁t + a₂t² + a₃t³ + a₄t⁴ + a₅t⁵</code>
 - **End-Effector:** High-flow vacuum venturi suction cup with instantaneous air blow-off release.`
   },
 
@@ -180,6 +180,26 @@ Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic
 3. **Safety Interlocks:** Dynamic velocity clamping, over-current trip detection, and physical limit switch verification.`
   },
 
+    "auilabs": {
+    title: "AUILabs: Collaborative Virtual Science Complex",
+    repo: "addy79/AUILabs",
+    badge: "Godot 4.7 | OpenXR | Multiplayer",
+    content: `# AUILabs: Collaborative Virtual Science Complex
+
+A multi-room Virtual Reality science facility built for **Al Akhawayn University in Ifrane (AUI)** using **Godot 4.7**, **OpenXR**, and team-isolated multiplayer networking.
+
+## Architecture & Team Isolation
+- **Team-Isolated Grand Hall:** Users create or join independent team sessions (1 host + up to 4 peers) with synchronized avatars, floating nametags, and a central holographic team terminal.
+- **Dual VR + Desktop Mode:** Automatically switches between 6-DOF OpenXR VR controllers and desktop first-person controls (WASD, sprint, jump, mouse grab/throw).
+- **Articulated Avatars & Planar Mirror:** Lab-coated researcher avatars with head/neck pitch tracking, color-coded safety visors, and a real-time planar reflection mirror.
+
+## Specialized Course Laboratories
+- **Chemistry 1 Wing:** Dual-burette titration stands, analytical balance with draft shield, hotplate magnetic stirrer, Bunsen burner, Pyrex glassware, and reagent bottles.
+- **Mechanics of Materials Wing:** Instron 5980 Universal Testing Machine with live stress-strain display, ASTM E8 dogbone specimens, beam deflection rig, torsion rig, and Mohr's Circle theory board.
+- **Calculus Wing:** 3D multivariable quadric surface projector, gradient/tangent plane visualizers, and Riemann sum disk/washer station.
+- **Reverse Engineering Wing:** Structured blue-light 3D optical scanner with deviation heatmap, helical spur gearbox teardown bench, and digital Vernier calipers.
+- **Physics 2 (PHY 1402) & Optics:** Dedicated physics benches, oscilloscope station, and optical/breadboard instrumentation.`
+  },
   "brushlesslab": {
     repo: "addy79/brushlesslab",
     title: "BrushlessLab: 3-Phase BLDC Diagnostic Bench",
@@ -326,8 +346,8 @@ Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic
 
 ## Mathematical Formulation
 The cycloid disk pitch profile is derived from parametric epicycloid equations:
-`x(θ) = R cos(θ) − R_r cos(θ + ψ) − e cos((N + 1)θ)`
-`y(θ) = R sin(θ) − R_r sin(θ + ψ) − e sin((N + 1)θ)`
+<code class="readme-equation">x(θ) = R cos(θ) − R_r cos(θ + ψ) − e cos((N + 1)θ)</code>
+<code class="readme-equation">y(θ) = R sin(θ) − R_r sin(θ + ψ) − e sin((N + 1)θ)</code>
 
 ## Components
 - Dual counterbalanced 180° out-of-phase cycloidal discs eliminating radial shaft vibrations.
@@ -345,7 +365,7 @@ The cycloid disk pitch profile is derived from parametric epicycloid equations:
 
 ## Kinematic Formulation
 Closed-form inverse kinematics solving linear actuator lengths l_i from desired platform pose T = [R | p]:
-`l_i = p + R · b_i − a_i`
+<code class="readme-equation">l_i = p + R · b_i − a_i</code>
 where a_i and b_i denote base and platform universal joint anchor coordinates.
 
 ## Hardware
@@ -364,7 +384,7 @@ where a_i and b_i denote base and platform universal joint anchor coordinates.
 ## Kinematic Analysis
 - Three actuated parallel arms driven by direct-drive rotary actuators at 120° base separation.
 - Lightweight carbon-fiber tubular parallelogram linkages maintaining planar end-effector orientation:
-`(x_i − x)² + (y_i − y)² + (z_i − z)² = L²`
+<code class="readme-equation">(x_i − x)² + (y_i − y)² + (z_i − z)² = L²</code>
 - Up to 150 picks per minute with sub-millimeter positional repeatability.`
   },
 

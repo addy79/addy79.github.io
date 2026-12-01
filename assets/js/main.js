@@ -40,6 +40,7 @@ function getPinnedProjects() {
   // Default pinned projects
   return [
     "pioneer-rov",
+    "auilabs",
     "self-balancing",
     "quadruped",
     "micromouse",
