@@ -331,13 +331,13 @@ const SEARCH_INDEX = [
     title: "Education & Experience Timeline",
     category: "Experience",
     url: "/#experience",
-    keywords: "pioneer rov digital twin aui instructional designer vr developer teaching assistant learning facilitator physics chemistry suleiman psychology robotics tutor python tutor riyad school errachidia graphic designer mini cnc"
+    keywords: "pioneer rov digital twin aui instructional designer vr developer teaching assistant learning fellow physics chemistry suleiman psychology robotics tutor python tutor riyad school errachidia graphic designer mini cnc"
   },
   {
     title: "Curriculum Vitae",
     category: "CV",
     url: "/cv/",
-    keywords: "education al akhawayn university aui bsge general engineering mechatronics instructional designer vr developer teaching assistant learning facilitator physics chemistry psychology lycee technique errachidia tutor graphic design amazigh arabic french english"
+    keywords: "education al akhawayn university aui bsge general engineering mechatronics instructional designer vr developer teaching assistant learning fellow physics chemistry psychology lycee technique errachidia tutor graphic design amazigh arabic french english"
   }
 ];
 
