@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Portfolio Stylesheet — Asmae El Harti (addy79.github.io)
+   Portfolio Stylesheet | Asmae El Harti (addy79.github.io)
    Clean technical editorial design for Mechatronics, Robotics & XR
    ========================================================================== */
 
@@ -455,7 +455,7 @@ code, pre, .font-mono {
   margin-bottom: 0;
 }
 
-/* The Obsession — 4 Eras */
+/* The Obsession (4 Eras) */
 .eras-list {
   border-left: 2px solid var(--global-divider-color);
   padding-left: 1.5rem;

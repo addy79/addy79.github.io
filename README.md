@@ -1,4 +1,4 @@
-# Asmae El Harti — Engineering & Academic Portfolio
+# Asmae El Harti | Engineering & Academic Portfolio
 
 Portfolio website of **Asmae El Harti** ([addy79](https://github.com/addy79)), hosted at **[addy79.github.io](https://addy79.github.io/)**.
 

@@ -202,7 +202,7 @@ Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic
     badge: "Reverse-Engineering & OpenXR",
     content: `# VRMechanics: Teardown & Reverse-Engineering Trainer
 **Platform:** Godot 4.x & OpenXR Spatial VR
-**Core Rule:** Realistic technician reverse-engineering — fasteners first, safety disconnects, and proper tool sequencing.
+**Core Rule:** Realistic technician reverse-engineering: fasteners first, safety disconnects, and proper tool sequencing.
 
 ## 5 Complete Mechanical Teardowns
 - **Precision Cycloidal Gearbox (9 Steps):** Hex socket bolts, eccentric drive pin inspection, needle roller removal, cycloidal disc balance verification.
