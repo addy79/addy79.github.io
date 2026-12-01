@@ -5,18 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-  <title>XRLab | Asmae El Harti</title>
+  <title>XRLab — Asmae El Harti</title>
   <meta name="author" content="Asmae El Harti">
-  <meta name="description" content="XRLab: In-browser 3D physics engines, spatial computing, and WebXR applications by Asmae El Harti.">
+  <meta name="description" content="XRLab: Browser-accessible 3D physics engines, spatial computing, and WebXR engineering laboratories by Asmae El Harti.">
 
   <!-- Favicon -->
-  <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23b91c1c'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='700' font-size='13' fill='white'>AE</text></svg>">
 
   <!-- Fonts & Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Roboto+Slab:wght@400;500;700&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
 
   <!-- Custom Styles -->
   <link rel="stylesheet" href="/assets/css/main.css">
@@ -31,14 +30,14 @@
     <nav class="navbar navbar-expand-md fixed-top" role="navigation">
       <div class="container">
         <a class="navbar-brand" href="/">
-          <span class="initials-badge">AEH</span> Asmae El Harti
+          <span class="brand-mark">AE</span> Asmae El Harti
         </a>
 
         <div class="d-flex align-items-center ml-auto order-md-2">
           <button class="search-btn" onclick="openSearchModal()" title="Search portfolio">
             <i class="fa-solid fa-magnifying-glass"></i> <kbd>ctrl k</kbd>
           </button>
-          <button class="toggle-btn" onclick="toggleTheme()" title="Switch Light/Dark/System theme">
+          <button class="toggle-btn" onclick="toggleTheme()" title="Switch Light/Dark theme">
             <i id="theme-toggle-icon" class="fa-solid fa-sun"></i>
           </button>
           <button class="navbar-toggler ml-2" type="button" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -49,19 +48,19 @@
         <div class="collapse navbar-collapse order-md-1" id="navbarNav">
           <ul class="navbar-nav ml-auto">
             <li class="nav-item">
-              <a class="nav-link" href="/">about</a>
+              <a class="nav-link" href="/">About</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="/projects/">projects</a>
+              <a class="nav-link" href="/projects/">Projects</a>
             </li>
             <li class="nav-item active">
               <a class="nav-link" href="/lab/">XRLab <span class="sr-only">(current)</span></a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="/cv/">cv</a>
+              <a class="nav-link" href="/cv/">CV</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="/#contact">contact</a>
+              <a class="nav-link" href="/#contact">Contact</a>
             </li>
           </ul>
         </div>
@@ -73,30 +72,20 @@
   <main class="container mt-4" role="main">
     <div class="post">
       <header class="post-header">
-        <div class="d-flex align-items-center gap-2 mb-2">
-          <span class="lab-pill-live"><span class="pulse-dot"></span> LIVE WEBXR &amp; 3D RUNTIME</span>
-        </div>
-        <h1 class="post-title">
-          <span class="font-weight-bold">XR</span>Lab
-        </h1>
+        <div class="intro-eyebrow">WebAssembly &middot; WebXR</div>
+        <h1 class="post-title">XRLab</h1>
         <p class="desc">
-          High-performance spatial computing, multivariable physics engines, and mechanical inspection trainers running directly inside your browser (WASD + mouse), or inside Meta Quest for full 6-DOF WebXR immersion.
+          Interactive 3D simulation laboratories and mechanical trainers compiled for browser execution (WASD + mouse) and Meta Quest 6-DOF WebXR.
         </p>
       </header>
 
       <!-- Quick Device Guide -->
       <div class="lab-header mb-4">
         <div class="lab-device-guide">
-          <div class="d-flex flex-wrap align-items-center justify-content-between">
-            <div class="guide-item mr-3 mb-1 mb-md-0">
-              <i class="fa-solid fa-desktop text-danger mr-1"></i> <strong>Desktop / Laptop:</strong> WASD to fly &bull; Right-Click + Drag to rotate &bull; Scroll to zoom
-            </div>
-            <div class="guide-item mr-3 mb-1 mb-md-0">
-              <i class="fa-solid fa-vr-cardboard text-danger mr-1"></i> <strong>VR Headset:</strong> Open in Quest Browser &bull; Click "Enter VR"
-            </div>
-            <div class="guide-item mb-1 mb-md-0">
-              <i class="fa-solid fa-bolt text-warning mr-1"></i> <strong>Zero-Install:</strong> 100% Client-Side WebAssembly
-            </div>
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <div><strong>Desktop:</strong> WASD to move &middot; Right-click + drag to look &middot; Scroll to zoom</div>
+            <div><strong>Meta Quest:</strong> Open in Quest Browser &middot; Select "Enter VR"</div>
+            <div><strong>Runtime:</strong> Client-side Godot 4 WebAssembly</div>
           </div>
         </div>
       </div>
@@ -108,32 +97,30 @@
         <div class="col-lg-6 mb-4">
           <div class="lab-app-card">
             <div class="lab-img-box">
-              <img src="/assets/img/calc_vr.jpg" alt="CalcVR 3D Multivariable Simulation">
-              <div class="lab-overlay-tag"><i class="fa-solid fa-cube mr-1"></i> WebXR + Desktop 3D</div>
+              <img src="/assets/img/calc_vr.png" alt="CalcVR 3D multivariable surface plot">
+              <div class="lab-overlay-tag">WebXR + Desktop</div>
             </div>
             <div class="lab-card-content">
-              <div class="d-flex justify-content-between align-items-baseline">
+              <div class="d-flex justify-content-between align-items-baseline gap-2">
                 <h3 class="lab-app-title">CalcVR: Multivariable Calculus</h3>
-                <span class="badge-tag">Godot 4 &bull; WebXR</span>
+                <span class="badge-tag">Godot 4</span>
               </div>
               <p class="lab-app-desc">
-                Spatial 3D mathematical visualization: dynamic scalar surfaces $z = f(x, y)$, tangent planes, gradient descent vectors, solids of revolution with Riemann slicing, and vector curl/divergence probes.
+                Spatial mathematical visualizer for scalar surfaces <i>z</i> = <i>f</i>(<i>x</i>, <i>y</i>), tangent planes, gradient vectors, solids of revolution with Riemann slicing, and vector curl/divergence probes.
               </p>
               <div class="lab-specs-strip">
-                <span><i class="fa-solid fa-gamepad mr-1"></i> WASD + Mouse</span>
-                <span><i class="fa-solid fa-vr-cardboard mr-1"></i> Quest 6-DOF</span>
-                <span><i class="fa-solid fa-bolt mr-1"></i> WebAssembly</span>
+                <span>WASD + Mouse</span>
+                <span>Quest 6-DOF</span>
+                <span>WebAssembly</span>
               </div>
               <div class="lab-action-row">
                 <button class="btn-folio btn-folio-primary" onclick="launchLabApp('calcvr')">
-                  <i class="fa-solid fa-play mr-1"></i> Launch 3D Demo
+                  <i class="fa-solid fa-play"></i> Launch Demo
                 </button>
                 <a href="https://github.com/addy79/vr-calculus/releases/download/v1.0.0/vr-calculus-quest.apk" target="_blank" rel="noopener noreferrer" class="btn-folio" title="Download standalone APK for Meta Quest">
-                  <i class="fa-brands fa-android mr-1"></i> Quest APK
+                  <i class="fa-brands fa-android"></i> Quest APK
                 </a>
-                <button class="btn-folio" onclick="openReadmeModal('calc-vr')">
-                  <i class="fa-brands fa-github mr-1"></i> README.md
-                </button>
+                <button class="btn-folio" onclick="openReadmeModal('calc-vr')">README</button>
               </div>
             </div>
           </div>
@@ -143,32 +130,30 @@
         <div class="col-lg-6 mb-4">
           <div class="lab-app-card">
             <div class="lab-img-box">
-              <img src="/assets/img/vrfields.png" alt="VRFields Maxwell Vector Engine">
-              <div class="lab-overlay-tag"><i class="fa-solid fa-atom mr-1"></i> WebXR + Desktop 3D</div>
+              <img src="/assets/img/vrfields.png" alt="VRFields vector field visualization">
+              <div class="lab-overlay-tag">WebXR + Desktop</div>
             </div>
             <div class="lab-card-content">
-              <div class="d-flex justify-content-between align-items-baseline">
+              <div class="d-flex justify-content-between align-items-baseline gap-2">
                 <h3 class="lab-app-title">VRFields: Maxwell Vector Engine</h3>
-                <span class="badge-tag">GLSL &bull; Compute/CPU</span>
+                <span class="badge-tag">GLSL Compute</span>
               </div>
               <p class="lab-app-desc">
-                Electromagnetic field laboratory: 3D magnetic flux lines, Coulomb electrostatic potentials, dynamic particle advection under Lorentz forces, and spatial divergence/curl probes.
+                Electromagnetic field simulator rendering 3D magnetic flux lines, Coulomb potentials, Lorentz-force particle advection, and interactive divergence and curl probes.
               </p>
               <div class="lab-specs-strip">
-                <span><i class="fa-solid fa-gamepad mr-1"></i> WASD + Mouse</span>
-                <span><i class="fa-solid fa-vr-cardboard mr-1"></i> Quest 6-DOF</span>
-                <span><i class="fa-solid fa-microchip mr-1"></i> Hybrid Pipeline</span>
+                <span>WASD + Mouse</span>
+                <span>Quest 6-DOF</span>
+                <span>GPU / CPU Pipeline</span>
               </div>
               <div class="lab-action-row">
                 <button class="btn-folio btn-folio-primary" onclick="launchLabApp('vrfields')">
-                  <i class="fa-solid fa-play mr-1"></i> Launch 3D Demo
+                  <i class="fa-solid fa-play"></i> Launch Demo
                 </button>
                 <a href="https://github.com/addy79/vrfields/releases/download/v1.0.0/vrfields-quest.apk" target="_blank" rel="noopener noreferrer" class="btn-folio" title="Download standalone APK for Meta Quest">
-                  <i class="fa-brands fa-android mr-1"></i> Quest APK
+                  <i class="fa-brands fa-android"></i> Quest APK
                 </a>
-                <button class="btn-folio" onclick="openReadmeModal('vrfields')">
-                  <i class="fa-brands fa-github mr-1"></i> README.md
-                </button>
+                <button class="btn-folio" onclick="openReadmeModal('vrfields')">README</button>
               </div>
             </div>
           </div>
@@ -178,29 +163,27 @@
         <div class="col-lg-6 mb-4">
           <div class="lab-app-card">
             <div class="lab-img-box">
-              <img src="/assets/img/vrmechanics.png" alt="VRMechanics Mechanical Teardown Lab">
-              <div class="lab-overlay-tag"><i class="fa-solid fa-wrench mr-1"></i> WebXR + Desktop 3D</div>
+              <img src="/assets/img/vrmechanics.png" alt="VRMechanics robot arm teardown bench">
+              <div class="lab-overlay-tag">WebXR + Desktop</div>
             </div>
             <div class="lab-card-content">
-              <div class="d-flex justify-content-between align-items-baseline">
+              <div class="d-flex justify-content-between align-items-baseline gap-2">
                 <h3 class="lab-app-title">VRMechanics: Teardown Trainer</h3>
-                <span class="badge-tag">Godot 4 &bull; Kinematics</span>
+                <span class="badge-tag">Godot 4</span>
               </div>
               <p class="lab-app-desc">
-                Spatial mechanical disassembly trainer: Cycloidal gearbox, electric BLDC motor, 6-DOF robot arm, VR headset, and smartphone inspection with guided assembly sequencing.
+                Guided mechanical disassembly trainer covering a gearbox, BLDC motor, 6-DOF robot arm, VR headset, and smartphone with fastener sequencing and tool selection.
               </p>
               <div class="lab-specs-strip">
-                <span><i class="fa-solid fa-gamepad mr-1"></i> WASD + Mouse</span>
-                <span><i class="fa-solid fa-vr-cardboard mr-1"></i> Quest 6-DOF</span>
-                <span><i class="fa-solid fa-gears mr-1"></i> Kinematics</span>
+                <span>WASD + Mouse</span>
+                <span>Quest 6-DOF</span>
+                <span>Assembly Sequencing</span>
               </div>
               <div class="lab-action-row">
                 <button class="btn-folio btn-folio-primary" onclick="launchLabApp('vrmechanics')">
-                  <i class="fa-solid fa-play mr-1"></i> Launch 3D Demo
+                  <i class="fa-solid fa-play"></i> Launch Demo
                 </button>
-                <button class="btn-folio" onclick="openReadmeModal('vrmechanics')">
-                  <i class="fa-brands fa-github mr-1"></i> README.md
-                </button>
+                <button class="btn-folio" onclick="openReadmeModal('vrmechanics')">README</button>
               </div>
             </div>
           </div>
@@ -210,32 +193,30 @@
         <div class="col-lg-6 mb-4">
           <div class="lab-app-card">
             <div class="lab-img-box">
-              <img src="/assets/img/mmlab_vr.jpg" alt="MMLabVR Mechanics of Materials Laboratory">
-              <div class="lab-overlay-tag"><i class="fa-solid fa-chart-line mr-1"></i> WebXR + Desktop 3D</div>
+              <img src="/assets/img/mmlab_vr.png" alt="MMLabVR beam bending and shear-moment diagram">
+              <div class="lab-overlay-tag">WebXR + Desktop</div>
             </div>
             <div class="lab-card-content">
-              <div class="d-flex justify-content-between align-items-baseline">
+              <div class="d-flex justify-content-between align-items-baseline gap-2">
                 <h3 class="lab-app-title">MMLabVR: Mechanics of Materials</h3>
-                <span class="badge-tag">Godot 4 &bull; 11 Benches</span>
+                <span class="badge-tag">11 Test Rigs</span>
               </div>
               <p class="lab-app-desc">
-                Virtual materials science lab spanning 11 interactive rigs: tensile/compression tests with von Mises stress contours, shaft torsion rigs, beam deflection, and 3D Mohr's circle.
+                Virtual materials testing laboratory spanning 11 benches: axial tension with von Mises stress contours, shaft torsion, beam shear/moment deflection, and 3D Mohr's circle.
               </p>
               <div class="lab-specs-strip">
-                <span><i class="fa-solid fa-gamepad mr-1"></i> WASD + Mouse</span>
-                <span><i class="fa-solid fa-vr-cardboard mr-1"></i> Quest 6-DOF</span>
-                <span><i class="fa-solid fa-flask mr-1"></i> Materials FEA</span>
+                <span>WASD + Mouse</span>
+                <span>Quest 6-DOF</span>
+                <span>Structural Mechanics</span>
               </div>
               <div class="lab-action-row">
                 <button class="btn-folio btn-folio-primary" onclick="launchLabApp('mmlabvr')">
-                  <i class="fa-solid fa-play mr-1"></i> Launch 3D Demo
+                  <i class="fa-solid fa-play"></i> Launch Demo
                 </button>
                 <a href="https://github.com/addy79/MMLabVR/releases/download/v1.0.0/mmlabvr-quest.apk" target="_blank" rel="noopener noreferrer" class="btn-folio" title="Download standalone APK for Meta Quest">
-                  <i class="fa-brands fa-android mr-1"></i> Quest APK
+                  <i class="fa-brands fa-android"></i> Quest APK
                 </a>
-                <button class="btn-folio" onclick="openReadmeModal('mmlab-vr')">
-                  <i class="fa-brands fa-github mr-1"></i> README.md
-                </button>
+                <button class="btn-folio" onclick="openReadmeModal('mmlab-vr')">README</button>
               </div>
             </div>
           </div>
@@ -245,32 +226,30 @@
         <div class="col-lg-6 mb-4">
           <div class="lab-app-card">
             <div class="lab-img-box">
-              <img src="/assets/img/coassembly_vr.png" alt="CoAssembly Collaborative Engineering Workspace">
-              <div class="lab-overlay-tag"><i class="fa-solid fa-users-gear mr-1"></i> WebXR + Desktop 3D</div>
+              <img src="/assets/img/coassembly_vr.png" alt="CoAssembly multi-user collaborative bench">
+              <div class="lab-overlay-tag">WebXR + Desktop</div>
             </div>
             <div class="lab-card-content">
-              <div class="d-flex justify-content-between align-items-baseline">
+              <div class="d-flex justify-content-between align-items-baseline gap-2">
                 <h3 class="lab-app-title">CoAssembly: Collaborative CAD</h3>
-                <span class="badge-tag">Godot 4 &bull; Spatial Network</span>
+                <span class="badge-tag">Multi-User</span>
               </div>
               <p class="lab-app-desc">
-                Multi-user collaborative spatial workspace enabling distributed engineers to jointly manipulate, inspect, and evaluate full-scale mechanical assemblies with synced physics and spatial audio.
+                Networked spatial workspace allowing distributed participants to jointly manipulate, align, and inspect multi-part mechanical assemblies with synchronized physics.
               </p>
               <div class="lab-specs-strip">
-                <span><i class="fa-solid fa-gamepad mr-1"></i> WASD + Mouse</span>
-                <span><i class="fa-solid fa-vr-cardboard mr-1"></i> Quest 6-DOF</span>
-                <span><i class="fa-solid fa-network-wired mr-1"></i> Spatial Sockets</span>
+                <span>WASD + Mouse</span>
+                <span>Quest 6-DOF</span>
+                <span>ENet / Spatial Sync</span>
               </div>
               <div class="lab-action-row">
                 <button class="btn-folio btn-folio-primary" onclick="launchLabApp('coassembly')">
-                  <i class="fa-solid fa-play mr-1"></i> Launch 3D Demo
+                  <i class="fa-solid fa-play"></i> Launch Demo
                 </button>
                 <a href="https://github.com/addy79/CoAssembly/releases/download/v1.0.0/coassembly-quest.apk" target="_blank" rel="noopener noreferrer" class="btn-folio" title="Download standalone APK for Meta Quest">
-                  <i class="fa-brands fa-android mr-1"></i> Quest APK
+                  <i class="fa-brands fa-android"></i> Quest APK
                 </a>
-                <button class="btn-folio" onclick="openReadmeModal('coassembly')">
-                  <i class="fa-brands fa-github mr-1"></i> README.md
-                </button>
+                <button class="btn-folio" onclick="openReadmeModal('coassembly')">README</button>
               </div>
             </div>
           </div>
@@ -282,9 +261,9 @@
 
   <!-- Footer -->
   <footer>
-    <div class="container text-center">
-      <p class="mb-1">&copy; 2024 Asmae El Harti. Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>.</p>
-      <p class="small text-muted mb-0">General Engineer &bull; Mechatronics | Al Akhawayn University in Ifrane</p>
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span>&copy; 2026 Asmae El Harti &middot; Al Akhawayn University in Ifrane</span>
+      <span>Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></span>
     </div>
   </footer>
 
@@ -293,13 +272,13 @@
     <div class="search-modal">
       <div class="search-input-wrapper">
         <i class="fa-solid fa-magnifying-glass"></i>
-        <input type="text" id="search-query-input" class="search-input" placeholder="Search projects, tools, timeline, CV..." autocomplete="off">
+        <input type="text" id="search-query-input" class="search-input" placeholder="Search projects, tools, CV..." autocomplete="off">
         <button class="toggle-btn" onclick="closeSearchModal()" style="border:none; padding:0 5px;" title="Close"><i class="fa-solid fa-xmark"></i></button>
       </div>
       <div id="search-results-container" class="search-results"></div>
       <div class="search-footer">
         <span><kbd>Esc</kbd> to close</span>
-        <span>Navigation: Click or Enter</span>
+        <span>Enter to open</span>
       </div>
     </div>
   </div>
@@ -307,6 +286,5 @@
   <script src="/assets/js/search.js"></script>
   <script src="/assets/js/readme-data.js"></script>
   <script src="/assets/js/main.js"></script>
-  <script src="/assets/js/kinematics-bg.js"></script>
 </body>
 </html>

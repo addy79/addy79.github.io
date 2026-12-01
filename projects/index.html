@@ -5,18 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-  <title>Engineering Portfolio | Asmae El Harti</title>
+  <title>Projects — Asmae El Harti</title>
   <meta name="author" content="Asmae El Harti">
-  <meta name="description" content="Engineering portfolio of Asmae El Harti: Robotics, Autonomous Systems, Cyber-Physical Digital Twins, and Mechatronics.">
+  <meta name="description" content="Engineering projects by Asmae El Harti: robotics hardware, embedded control, cyber-physical digital twins, parametric CAD, and OpenXR simulations.">
 
   <!-- Favicon -->
-  <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23b91c1c'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='700' font-size='13' fill='white'>AE</text></svg>">
 
   <!-- Fonts & Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Roboto+Slab:wght@400;500;700&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
 
   <!-- Custom Styles -->
   <link rel="stylesheet" href="/assets/css/main.css">
@@ -31,14 +30,14 @@
     <nav class="navbar navbar-expand-md fixed-top" role="navigation">
       <div class="container">
         <a class="navbar-brand" href="/">
-          <span class="initials-badge">AEH</span> Asmae El Harti
+          <span class="brand-mark">AE</span> Asmae El Harti
         </a>
 
         <div class="d-flex align-items-center ml-auto order-md-2">
           <button class="search-btn" onclick="openSearchModal()" title="Search portfolio">
             <i class="fa-solid fa-magnifying-glass"></i> <kbd>ctrl k</kbd>
           </button>
-          <button class="toggle-btn" onclick="toggleTheme()" title="Switch Light/Dark/System theme">
+          <button class="toggle-btn" onclick="toggleTheme()" title="Switch Light/Dark theme">
             <i id="theme-toggle-icon" class="fa-solid fa-sun"></i>
           </button>
           <button class="navbar-toggler ml-2" type="button" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -49,19 +48,19 @@
         <div class="collapse navbar-collapse order-md-1" id="navbarNav">
           <ul class="navbar-nav ml-auto">
             <li class="nav-item">
-              <a class="nav-link" href="/">about</a>
+              <a class="nav-link" href="/">About</a>
             </li>
             <li class="nav-item active">
-              <a class="nav-link" href="/projects/">projects <span class="sr-only">(current)</span></a>
+              <a class="nav-link" href="/projects/">Projects <span class="sr-only">(current)</span></a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="/lab/">XRLab</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="/cv/">cv</a>
+              <a class="nav-link" href="/cv/">CV</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="/#contact">contact</a>
+              <a class="nav-link" href="/#contact">Contact</a>
             </li>
           </ul>
         </div>
@@ -73,21 +72,20 @@
   <main class="container mt-4" role="main">
     <div class="post">
       <header class="post-header">
-        <h1 class="post-title">
-          <span class="font-weight-bold">Engineering</span> Portfolio
-        </h1>
-        <p class="desc">Autonomous robotics, embedded control systems, cyber-physical digital twins, precision kinematic transmissions, and spatial computing simulations.</p>
+        <div class="intro-eyebrow">Archive &middot; 38 Projects</div>
+        <h1 class="post-title">Engineering Projects</h1>
+        <p class="desc">Autonomous robotics, embedded motor control, hardware-in-the-loop digital twins, parametric CAD transmissions, and OpenXR simulations.</p>
       </header>
 
-      <!-- Category Filter Tabs with Interactive Pinned Option -->
+      <!-- Category Filter Tabs -->
       <div class="filter-tabs">
-        <button class="filter-btn active" data-filter="all">All Projects</button>
-        <button class="filter-btn" data-filter="filter-pinned"><i class="fa-solid fa-star text-warning mr-1"></i> Pinned / Highlights</button>
-        <button class="filter-btn" data-filter="filter-robotics"><i class="fa-solid fa-robot mr-1 text-danger"></i> Robotics &amp; Autonomous Systems</button>
-        <button class="filter-btn" data-filter="filter-bridge"><i class="fa-solid fa-network-wired mr-1"></i> Cyber-Physical &amp; Test Stands</button>
-        <button class="filter-btn" data-filter="filter-cad"><i class="fa-solid fa-gears mr-1"></i> Actuator Transmissions &amp; CAD</button>
-        <button class="filter-btn" data-filter="filter-xr"><i class="fa-solid fa-vr-cardboard mr-1"></i> XR &amp; Simulation</button>
-        <button class="filter-btn" data-filter="filter-games"><i class="fa-solid fa-gamepad mr-1"></i> Early Games Era</button>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="filter-pinned">Pinned</button>
+        <button class="filter-btn" data-filter="filter-robotics">Robotics &amp; Systems</button>
+        <button class="filter-btn" data-filter="filter-bridge">Cyber-Physical</button>
+        <button class="filter-btn" data-filter="filter-cad">CAD &amp; Mechanisms</button>
+        <button class="filter-btn" data-filter="filter-xr">XR &amp; Simulation</button>
+        <button class="filter-btn" data-filter="filter-games">Games &amp; Physics</button>
       </div>
 
       <!-- Projects Grid -->
@@ -101,7 +99,7 @@
         <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-bridge filter-pinned" id="pioneer-rov">
           <div class="project-card">
             <div class="img-wrapper">
-              <img src="/assets/img/pioneer_rov.png" alt="Pioneer ROV Underwater Robotics">
+              <img src="/assets/img/pioneer_rov.jpg" alt="Pioneer ROV Underwater Robotics">
             </div>
             <div class="card-body">
               <div class="d-flex justify-content-between align-items-baseline">
@@ -122,334 +120,7 @@
                 <span class="badge-tag">RS-485 Telemetry</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('pioneer-rov')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 2. Self-Balancing Inverted Pendulum Robot -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-pinned" id="self-balancing">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/balancing_robot.jpg" alt="Two-Wheeled Self-Balancing Robot">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">Self-Balancing Inverted Pendulum</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('self-balancing')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">Two-Wheeled Dynamic Balancing Platform &bull; STM32 &bull; Kalman Filter</div>
-              <p class="card-text">
-                Autonomous two-wheeled inverted pendulum balancing platform engineered around an STM32 ARM Cortex microcontroller. Fuses high-rate 6-axis MPU6050 accelerometer and gyroscope data through a discrete Kalman filter, driving optical quadrature encoders and a 200 Hz cascaded PID balance and position velocity loop.
-              </p>
-              <div>
-                <span class="badge-tag">STM32</span>
-                <span class="badge-tag">Kalman Filter</span>
-                <span class="badge-tag">Cascaded PID</span>
-                <span class="badge-tag">Inverted Pendulum</span>
-                <span class="badge-tag">Optical Encoders</span>
-                <span class="badge-tag">Dynamic Balance</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('self-balancing')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 3. 12-DOF Quadruped Walking Robot -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-pinned" id="quadruped">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/quadruped_robot.jpg" alt="12-DOF Quadruped Locomotion Robot">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">12-DOF Quadruped Walking Robot</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('quadruped')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">Dynamic Legged Locomotion &bull; Bezier Trajectories &bull; IMU Stabilization</div>
-              <p class="card-text">
-                Bio-inspired 4-legged walking robot featuring 12 active degrees of freedom (3 DOF per limb) with custom carbon-fiber and CNC aluminum chassis. Features 3-DOF analytical leg inverse kinematics, parametric 12-point Bezier curve foot trajectory generation, trotting gaits, and active IMU-driven torso roll/pitch attitude compensation.
-              </p>
-              <div>
-                <span class="badge-tag">12-DOF</span>
-                <span class="badge-tag">Legged Robotics</span>
-                <span class="badge-tag">Inverse Kinematics</span>
-                <span class="badge-tag">Bezier Gait</span>
-                <span class="badge-tag">IMU Stabilization</span>
-                <span class="badge-tag">Mechatronics</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('quadruped')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4. Autonomous Micromouse Maze Solver -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-pinned" id="micromouse">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/micromouse.jpg" alt="Autonomous Micromouse Maze Solver">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">Autonomous Micromouse Maze Solver</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('micromouse')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">Competition Labyrinth Navigation &bull; Flood-Fill &bull; Optical Odometry</div>
-              <p class="card-text">
-                High-speed autonomous maze navigation robot engineered for 16&times;16 competition labyrinths. Implements real-time dynamic Flood-Fill path planning, diagonal turn profiles, multi-channel side/diagonal IR rangefinder sensing with ambient light cancellation, and micro-coreless DC drive with high-traction silicone tires.
-              </p>
-              <div>
-                <span class="badge-tag">Micromouse</span>
-                <span class="badge-tag">Flood-Fill Algorithm</span>
-                <span class="badge-tag">Infrared Odometry</span>
-                <span class="badge-tag">Autonomous Navigation</span>
-                <span class="badge-tag">High-Speed Motion</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('micromouse')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 5. 4-DOF SCARA Robotic Manipulator -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-pinned" id="scara-robot">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/scara_robot.jpg" alt="4-DOF SCARA Robotic Manipulator">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">4-DOF SCARA Robotic Manipulator</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('scara-robot')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">Selective Compliance Assembly Arm &bull; Stepper Motion &bull; Kinematics</div>
-              <p class="card-text">
-                Precision selective compliance articulated robot arm engineered for high-speed pick-and-place assembly. Features planar 2-link analytical kinematics, NEMA 17 stepper motors with GT2 timing belt reduction, vertical ballscrew Z-axis elevation, and pneumatic vacuum tool end-effector.
-              </p>
-              <div>
-                <span class="badge-tag">SCARA</span>
-                <span class="badge-tag">Robotic Arm</span>
-                <span class="badge-tag">Analytical Kinematics</span>
-                <span class="badge-tag">NEMA 17 Steppers</span>
-                <span class="badge-tag">Ballscrew</span>
-                <span class="badge-tag">Pneumatics</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('scara-robot')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 6. Digitwin1 Cyber-Physical Twin -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-bridge filter-robotics filter-xr filter-pinned" id="digitwin1">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/digitwin_actuator.jpg" alt="Digitwin1 Cyber-Physical Actuator">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">Digitwin1 Cyber-Physical Twin</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('digitwin1')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">Hardware-in-the-Loop Actuator &bull; Low-Latency UDP &bull; OpenXR</div>
-              <p class="card-text">
-                Hardware-in-the-loop (HIL) 1-DOF robotic actuator digital twin connecting a physical actuator and encoder test stand with an OpenXR spatial simulation in Godot. Streams real-time encoder angles, torque setpoints, dynamic limits, and automated safety interlocks over low-latency UDP sockets.
-              </p>
-              <div>
-                <span class="badge-tag">Godot</span>
-                <span class="badge-tag">OpenXR</span>
-                <span class="badge-tag">Raspberry Pi</span>
-                <span class="badge-tag">UDP Bridge</span>
-                <span class="badge-tag">Python Daemon</span>
-                <span class="badge-tag">Control Systems</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('digitwin1')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 7. STM32 FOC Brushless Servo Driver -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-bridge filter-robotics filter-pinned" id="stm32-foc">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/stm32_foc_driver.jpg" alt="STM32 FOC Brushless Servo Driver">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">STM32 FOC Brushless Servo Driver</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('stm32-foc')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">Field-Oriented Control &bull; AS5048A SPI Encoder &bull; CAN Bus</div>
-              <p class="card-text">
-                Custom high-performance Field-Oriented Control (FOC) driver board for 3-phase BLDC and PMSM actuators. Implements Space Vector PWM (SVPWM) modulation, AS5048A 14-bit magnetic absolute rotary encoder feedback over high-speed SPI, low-side inline current shunt sensing, and 20 kHz cascaded torque, velocity, and position control loops with isolated CAN bus and UART telemetry.
-              </p>
-              <div>
-                <span class="badge-tag">STM32</span>
-                <span class="badge-tag">Field-Oriented Control</span>
-                <span class="badge-tag">SVPWM</span>
-                <span class="badge-tag">AS5048A Encoder</span>
-                <span class="badge-tag">CAN Bus</span>
-                <span class="badge-tag">Power Electronics</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('stm32-foc')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 8. 3-DOF Force-Feedback Haptic Stylus -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-bridge filter-xr filter-robotics filter-pinned" id="haptic-stylus">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/haptic_stylus.jpg" alt="3-DOF Haptic Teleoperation Stylus">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">3-DOF Force-Feedback Haptic Stylus</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('haptic-stylus')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">Bilateral Impedance Control &bull; Godot OpenXR &bull; Force Reflection</div>
-              <p class="card-text">
-                Desktop haptic master teleoperation device built with a CNC aluminum pantograph linkage and zero-backlash capstan cable drives. Coupled to a Godot OpenXR spatial simulation over sub-2ms UDP sockets, calculating virtual contact normals, wall penetration forces, and surface friction textures to reflect physical resistance directly back to the user's hand.
-              </p>
-              <div>
-                <span class="badge-tag">Haptics</span>
-                <span class="badge-tag">Impedance Control</span>
-                <span class="badge-tag">OpenXR</span>
-                <span class="badge-tag">Godot</span>
-                <span class="badge-tag">Capstan Drive</span>
-                <span class="badge-tag">UDP Telemetry</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('haptic-stylus')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 9. Delta Robot High-Speed Vision Sorter -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-pinned" id="delta-vision-sorter">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/delta_vision_sorter.jpg" alt="Delta Robot High-Speed Vision Sorter">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">Delta Robot High-Speed Vision Sorter</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('delta-vision-sorter')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">TinyML &amp; OpenCV Vision &bull; Parallel Kinematics &bull; Conveyor Tracking</div>
-              <p class="card-text">
-                High-throughput automated sorting cell uniting a 3-DOF parallel Delta robot with an overhead industrial machine vision camera. Implements real-time workpiece centroid/orientation tracking, dynamic moving conveyor belt encoder synchronization, and quintic polynomial trajectory planning capable of executing 120+ picks per minute with a venturi vacuum gripper.
-              </p>
-              <div>
-                <span class="badge-tag">Delta Robot</span>
-                <span class="badge-tag">Computer Vision</span>
-                <span class="badge-tag">OpenCV / TinyML</span>
-                <span class="badge-tag">Conveyor Tracking</span>
-                <span class="badge-tag">Parallel Kinematics</span>
-                <span class="badge-tag">Pneumatics</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('delta-vision-sorter')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 10. Automated CNC 3D Wire Bender -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-bridge filter-pinned" id="cnc-wire-bender">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/cnc_wire_bender.jpg" alt="Automated CNC 3D Wire Bender">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">Automated CNC 3D Wire Bender</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('cnc-wire-bender')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">Mechatronic Wire Former &bull; Stepper Pinch Feed &bull; Embedded G-Code</div>
-              <p class="card-text">
-                Desktop automated mechatronics machine for continuous 3D spatial wire bending. Incorporates dual-wheel stepper pinch feed rolls, a coaxial rotary bending die with sub-degree angular positioning, pneumatic shear cutoff piston, and an embedded ESP32 G-code interpreter with lookahead motion planning for forming complex stainless steel spatial linkages.
-              </p>
-              <div>
-                <span class="badge-tag">ESP32</span>
-                <span class="badge-tag">CNC Motion</span>
-                <span class="badge-tag">G-Code Parser</span>
-                <span class="badge-tag">Stepper Control</span>
-                <span class="badge-tag">Pneumatic Shear</span>
-                <span class="badge-tag">Mechatronics</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('cnc-wire-bender')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 7. Autonomous Line-Tracking Robot -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-robotics" id="line-follower">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/robot_arm_6dof.png" alt="Autonomous Line-Tracking Robot">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">Autonomous Line-Tracking Robot</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('line-follower')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">Differential-Drive Competition Platform &bull; Robotics Era (~Age 12+)</div>
-              <p class="card-text">
-                High-speed mobile robotics platform featuring an 8-channel reflective infrared optocoupler sensor array, hardware PID steering loop, H-bridge dual DC motor driver, and custom laser-cut chassis built for competitive navigation tracks.
-              </p>
-              <div>
-                <span class="badge-tag">Arduino</span>
-                <span class="badge-tag">PID Steering</span>
-                <span class="badge-tag">IR Sensor Array</span>
-                <span class="badge-tag">Motor Control</span>
-                <span class="badge-tag">Robotics Era</span>
-              </div>
-              <div class="project-actions">
-                <span class="btn-folio text-muted"><i class="fa-solid fa-robot"></i> Embedded Hardware</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 8. Ultrasonic Autonomous Rover -->
-        <div class="col-lg-6 mb-4 project-grid-item filter-robotics" id="obstacle-rover">
-          <div class="project-card">
-            <div class="img-wrapper">
-              <img src="/assets/img/robot_arm_6dof.png" alt="Obstacle Avoidance Rover">
-            </div>
-            <div class="card-body">
-              <div class="d-flex justify-content-between align-items-baseline">
-                <h3 class="card-title">Ultrasonic Autonomous Rover</h3>
-                <button class="btn-folio btn-pin" onclick="togglePin('obstacle-rover')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
-              </div>
-              <div class="card-subtitle">Reactive Collision Avoidance Vehicle &bull; Robotics Era (~Age 12+)</div>
-              <p class="card-text">
-                Autonomous rover utilizing HC-SR04 ultrasonic rangefinders mounted on sweeping micro-servos to construct dynamic forward polar clearance maps. Executes reactive wall-following and path selection algorithms without human intervention.
-              </p>
-              <div>
-                <span class="badge-tag">Arduino</span>
-                <span class="badge-tag">Ultrasonic Rangefinder</span>
-                <span class="badge-tag">Servo Sweeper</span>
-                <span class="badge-tag">Autonomous Navigation</span>
-                <span class="badge-tag">Robotics</span>
-              </div>
-              <div class="project-actions">
-                <span class="btn-folio text-muted"><i class="fa-solid fa-robot"></i> Autonomous Rover</span>
+                <button class="btn-folio" onclick="openReadmeModal('pioneer-rov')">README</button>
               </div>
             </div>
           </div>
@@ -478,7 +149,312 @@
                 <span class="badge-tag">Godot</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('brushlesslab')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('brushlesslab')">README</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Self-Balancing Inverted Pendulum Robot -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-pinned" id="self-balancing">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Embedded Control // STM32</span><span class="exp-date">Kalman + 200 Hz PID</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">Self-Balancing Inverted Pendulum</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('self-balancing')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">Two-Wheeled Dynamic Balancing Platform &bull; STM32 &bull; Kalman Filter</div>
+              <p class="card-text">
+                Autonomous two-wheeled inverted pendulum balancing platform engineered around an STM32 ARM Cortex microcontroller. Fuses high-rate 6-axis MPU6050 accelerometer and gyroscope data through a discrete Kalman filter, driving optical quadrature encoders and a 200 Hz cascaded PID balance and position velocity loop.
+              </p>
+              <div>
+                <span class="badge-tag">STM32</span>
+                <span class="badge-tag">Kalman Filter</span>
+                <span class="badge-tag">Cascaded PID</span>
+                <span class="badge-tag">Inverted Pendulum</span>
+                <span class="badge-tag">Optical Encoders</span>
+                <span class="badge-tag">Dynamic Balance</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-folio" onclick="openReadmeModal('self-balancing')">README</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. 12-DOF Quadruped Walking Robot -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-pinned" id="quadruped">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Legged Robotics // 12-DOF</span><span class="exp-date">IK + Bezier Gaits</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">12-DOF Quadruped Walking Robot</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('quadruped')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">Dynamic Legged Locomotion &bull; Bezier Trajectories &bull; IMU Stabilization</div>
+              <p class="card-text">
+                Bio-inspired 4-legged walking robot featuring 12 active degrees of freedom (3 DOF per limb) with custom carbon-fiber and CNC aluminum chassis. Features 3-DOF analytical leg inverse kinematics, parametric 12-point Bezier curve foot trajectory generation, trotting gaits, and active IMU-driven torso roll/pitch attitude compensation.
+              </p>
+              <div>
+                <span class="badge-tag">12-DOF</span>
+                <span class="badge-tag">Legged Robotics</span>
+                <span class="badge-tag">Inverse Kinematics</span>
+                <span class="badge-tag">Bezier Gait</span>
+                <span class="badge-tag">IMU Stabilization</span>
+                <span class="badge-tag">Mechatronics</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-folio" onclick="openReadmeModal('quadruped')">README</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Autonomous Micromouse Maze Solver -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-pinned" id="micromouse">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Autonomous Nav // 16x16 Maze</span><span class="exp-date">Flood-Fill + IR</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">Autonomous Micromouse Maze Solver</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('micromouse')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">Competition Labyrinth Navigation &bull; Flood-Fill &bull; Optical Odometry</div>
+              <p class="card-text">
+                High-speed autonomous maze navigation robot engineered for 16&times;16 competition labyrinths. Implements real-time dynamic Flood-Fill path planning, diagonal turn profiles, multi-channel side/diagonal IR rangefinder sensing with ambient light cancellation, and micro-coreless DC drive with high-traction silicone tires.
+              </p>
+              <div>
+                <span class="badge-tag">Micromouse</span>
+                <span class="badge-tag">Flood-Fill Algorithm</span>
+                <span class="badge-tag">Infrared Odometry</span>
+                <span class="badge-tag">Autonomous Navigation</span>
+                <span class="badge-tag">High-Speed Motion</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-folio" onclick="openReadmeModal('micromouse')">README</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. 4-DOF SCARA Robotic Manipulator -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-pinned" id="scara-robot">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Manipulator // 4-DOF SCARA</span><span class="exp-date">Analytical IK</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">4-DOF SCARA Robotic Manipulator</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('scara-robot')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">Selective Compliance Assembly Arm &bull; Stepper Motion &bull; Kinematics</div>
+              <p class="card-text">
+                Precision selective compliance articulated robot arm engineered for high-speed pick-and-place assembly. Features planar 2-link analytical kinematics, NEMA 17 stepper motors with GT2 timing belt reduction, vertical ballscrew Z-axis elevation, and pneumatic vacuum tool end-effector.
+              </p>
+              <div>
+                <span class="badge-tag">SCARA</span>
+                <span class="badge-tag">Robotic Arm</span>
+                <span class="badge-tag">Analytical Kinematics</span>
+                <span class="badge-tag">NEMA 17 Steppers</span>
+                <span class="badge-tag">Ballscrew</span>
+                <span class="badge-tag">Pneumatics</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-folio" onclick="openReadmeModal('scara-robot')">README</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Digitwin1 Cyber-Physical Twin -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-bridge filter-robotics filter-xr filter-pinned" id="digitwin1">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Hardware-in-the-Loop // UDP</span><span class="exp-date">OpenXR + RPi</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">Digitwin1 Cyber-Physical Twin</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('digitwin1')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">Hardware-in-the-Loop Actuator &bull; Low-Latency UDP &bull; OpenXR</div>
+              <p class="card-text">
+                Hardware-in-the-loop (HIL) 1-DOF robotic actuator digital twin connecting a physical actuator and encoder test stand with an OpenXR spatial simulation in Godot. Streams real-time encoder angles, torque setpoints, dynamic limits, and automated safety interlocks over low-latency UDP sockets.
+              </p>
+              <div>
+                <span class="badge-tag">Godot</span>
+                <span class="badge-tag">OpenXR</span>
+                <span class="badge-tag">Raspberry Pi</span>
+                <span class="badge-tag">UDP Bridge</span>
+                <span class="badge-tag">Python Daemon</span>
+                <span class="badge-tag">Control Systems</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-folio" onclick="openReadmeModal('digitwin1')">README</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. STM32 FOC Brushless Servo Driver -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-bridge filter-robotics filter-pinned" id="stm32-foc">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Power Electronics // STM32</span><span class="exp-date">20 kHz SVPWM FOC</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">STM32 FOC Brushless Servo Driver</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('stm32-foc')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">Field-Oriented Control &bull; AS5048A SPI Encoder &bull; CAN Bus</div>
+              <p class="card-text">
+                Custom high-performance Field-Oriented Control (FOC) driver board for 3-phase BLDC and PMSM actuators. Implements Space Vector PWM (SVPWM) modulation, AS5048A 14-bit magnetic absolute rotary encoder feedback over high-speed SPI, low-side inline current shunt sensing, and 20 kHz cascaded torque, velocity, and position control loops with isolated CAN bus and UART telemetry.
+              </p>
+              <div>
+                <span class="badge-tag">STM32</span>
+                <span class="badge-tag">Field-Oriented Control</span>
+                <span class="badge-tag">SVPWM</span>
+                <span class="badge-tag">AS5048A Encoder</span>
+                <span class="badge-tag">CAN Bus</span>
+                <span class="badge-tag">Power Electronics</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-folio" onclick="openReadmeModal('stm32-foc')">README</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. 3-DOF Force-Feedback Haptic Stylus -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-bridge filter-xr filter-robotics filter-pinned" id="haptic-stylus">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Teleoperation // 3-DOF Haptics</span><span class="exp-date">Impedance Control</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">3-DOF Force-Feedback Haptic Stylus</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('haptic-stylus')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">Bilateral Impedance Control &bull; Godot OpenXR &bull; Force Reflection</div>
+              <p class="card-text">
+                Desktop haptic master teleoperation device built with a CNC aluminum pantograph linkage and zero-backlash capstan cable drives. Coupled to a Godot OpenXR spatial simulation over sub-2ms UDP sockets, calculating virtual contact normals, wall penetration forces, and surface friction textures to reflect physical resistance directly back to the user's hand.
+              </p>
+              <div>
+                <span class="badge-tag">Haptics</span>
+                <span class="badge-tag">Impedance Control</span>
+                <span class="badge-tag">OpenXR</span>
+                <span class="badge-tag">Godot</span>
+                <span class="badge-tag">Capstan Drive</span>
+                <span class="badge-tag">UDP Telemetry</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-folio" onclick="openReadmeModal('haptic-stylus')">README</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Delta Robot High-Speed Vision Sorter -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-pinned" id="delta-vision-sorter">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Machine Vision // Delta 3-DOF</span><span class="exp-date">OpenCV + TinyML</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">Delta Robot High-Speed Vision Sorter</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('delta-vision-sorter')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">TinyML &amp; OpenCV Vision &bull; Parallel Kinematics &bull; Conveyor Tracking</div>
+              <p class="card-text">
+                High-throughput automated sorting cell uniting a 3-DOF parallel Delta robot with an overhead industrial machine vision camera. Implements real-time workpiece centroid/orientation tracking, dynamic moving conveyor belt encoder synchronization, and quintic polynomial trajectory planning capable of executing 120+ picks per minute with a venturi vacuum gripper.
+              </p>
+              <div>
+                <span class="badge-tag">Delta Robot</span>
+                <span class="badge-tag">Computer Vision</span>
+                <span class="badge-tag">OpenCV / TinyML</span>
+                <span class="badge-tag">Conveyor Tracking</span>
+                <span class="badge-tag">Parallel Kinematics</span>
+                <span class="badge-tag">Pneumatics</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-folio" onclick="openReadmeModal('delta-vision-sorter')">README</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Automated CNC 3D Wire Bender -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-robotics filter-bridge filter-pinned" id="cnc-wire-bender">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Mechatronics // ESP32 CNC</span><span class="exp-date">G-Code + Stepper</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">Automated CNC 3D Wire Bender</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('cnc-wire-bender')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">Mechatronic Wire Former &bull; Stepper Pinch Feed &bull; Embedded G-Code</div>
+              <p class="card-text">
+                Desktop automated mechatronics machine for continuous 3D spatial wire bending. Incorporates dual-wheel stepper pinch feed rolls, a coaxial rotary bending die with sub-degree angular positioning, pneumatic shear cutoff piston, and an embedded ESP32 G-code interpreter with lookahead motion planning for forming complex stainless steel spatial linkages.
+              </p>
+              <div>
+                <span class="badge-tag">ESP32</span>
+                <span class="badge-tag">CNC Motion</span>
+                <span class="badge-tag">G-Code Parser</span>
+                <span class="badge-tag">Stepper Control</span>
+                <span class="badge-tag">Pneumatic Shear</span>
+                <span class="badge-tag">Mechatronics</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-folio" onclick="openReadmeModal('cnc-wire-bender')">README</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Autonomous Line-Tracking Robot -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-robotics" id="line-follower">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Autonomous Rover // PID</span><span class="exp-date">IR Sensor Array</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">Autonomous Line-Tracking Robot</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('line-follower')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">Differential-Drive Competition Platform &bull; Robotics Era (~Age 12+)</div>
+              <p class="card-text">
+                High-speed mobile robotics platform featuring an 8-channel reflective infrared optocoupler sensor array, hardware PID steering loop, H-bridge dual DC motor driver, and custom laser-cut chassis built for competitive navigation tracks.
+              </p>
+              <div>
+                <span class="badge-tag">Arduino</span>
+                <span class="badge-tag">PID Steering</span>
+                <span class="badge-tag">IR Sensor Array</span>
+                <span class="badge-tag">Motor Control</span>
+                <span class="badge-tag">Robotics Era</span>
+              </div>
+              <div class="project-actions">
+                <span class="btn-folio text-muted"><i class="fa-solid fa-robot"></i> Embedded Hardware</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Ultrasonic Autonomous Rover -->
+        <div class="col-lg-6 mb-4 project-grid-item filter-robotics" id="obstacle-rover">
+          <div class="project-card project-card--no-img">
+            <div class="spec-header"><span class="spec-domain">Autonomous Rover // Sonar</span><span class="exp-date">Ultrasonic Sweep</span></div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h3 class="card-title">Ultrasonic Autonomous Rover</h3>
+                <button class="btn-folio btn-pin" onclick="togglePin('obstacle-rover')" title="Toggle Pin"><i class="fa-regular fa-star"></i> Pin</button>
+              </div>
+              <div class="card-subtitle">Reactive Collision Avoidance Vehicle &bull; Robotics Era (~Age 12+)</div>
+              <p class="card-text">
+                Autonomous rover utilizing HC-SR04 ultrasonic rangefinders mounted on sweeping micro-servos to construct dynamic forward polar clearance maps. Executes reactive wall-following and path selection algorithms without human intervention.
+              </p>
+              <div>
+                <span class="badge-tag">Arduino</span>
+                <span class="badge-tag">Ultrasonic Rangefinder</span>
+                <span class="badge-tag">Servo Sweeper</span>
+                <span class="badge-tag">Autonomous Navigation</span>
+                <span class="badge-tag">Robotics</span>
+              </div>
+              <div class="project-actions">
+                <span class="btn-folio text-muted"><i class="fa-solid fa-robot"></i> Autonomous Rover</span>
               </div>
             </div>
           </div>
@@ -511,7 +487,7 @@
                 <span class="badge-tag">Motor CAD</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('bldc-outrunner')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('bldc-outrunner')">README</button>
               </div>
             </div>
           </div>
@@ -540,7 +516,7 @@
                 <span class="badge-tag">Robotics Joint</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('harmonic-drive')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('harmonic-drive')">README</button>
               </div>
             </div>
           </div>
@@ -569,7 +545,7 @@
                 <span class="badge-tag">Dynamic Balance</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('cycloidal-drive')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('cycloidal-drive')">README</button>
               </div>
             </div>
           </div>
@@ -598,7 +574,7 @@
                 <span class="badge-tag">FreeCAD</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('stewart-platform')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('stewart-platform')">README</button>
               </div>
             </div>
           </div>
@@ -626,7 +602,7 @@
                 <span class="badge-tag">Parallel Mechanisms</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('delta-robot')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('delta-robot')">README</button>
               </div>
             </div>
           </div>
@@ -655,7 +631,7 @@
                 <span class="badge-tag">FreeCAD</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('robot-arm-6dof')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('robot-arm-6dof')">README</button>
               </div>
             </div>
           </div>
@@ -684,7 +660,7 @@
                 <span class="badge-tag">Power Transmission</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')">README</button>
               </div>
             </div>
           </div>
@@ -713,7 +689,7 @@
                 <span class="badge-tag">Automotive CAD</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')">README</button>
               </div>
             </div>
           </div>
@@ -742,7 +718,7 @@
                 <span class="badge-tag">Solid Modeling</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')">README</button>
               </div>
             </div>
           </div>
@@ -771,7 +747,7 @@
                 <span class="badge-tag">Machined Surfaces</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')">README</button>
               </div>
             </div>
           </div>
@@ -800,7 +776,7 @@
                 <span class="badge-tag">Apex Seals</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')">README</button>
               </div>
             </div>
           </div>
@@ -829,7 +805,7 @@
                 <span class="badge-tag">Airfoil Blading</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')">README</button>
               </div>
             </div>
           </div>
@@ -858,7 +834,7 @@
                 <span class="badge-tag">FreeCAD</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')">README</button>
               </div>
             </div>
           </div>
@@ -887,7 +863,7 @@
                 <span class="badge-tag">Kinematics</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('freecad-suite')">README</button>
               </div>
             </div>
           </div>
@@ -921,7 +897,7 @@
               </div>
               <div class="project-actions">
                 <button class="btn-folio btn-folio-primary" onclick="launchLabApp('vrmechanics')" title="Play directly in browser or Meta Quest"><i class="fa-solid fa-play mr-1"></i> Play Web Demo</button>
-                <button class="btn-folio" onclick="openReadmeModal('vrmechanics')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('vrmechanics')">README</button>
               </div>
             </div>
           </div>
@@ -952,7 +928,7 @@
               <div class="project-actions">
                 <button class="btn-folio btn-folio-primary" onclick="launchLabApp('vrfields')" title="Play directly in browser or Meta Quest"><i class="fa-solid fa-play mr-1"></i> Play Web Demo</button>
                 <a href="https://github.com/addy79/vrfields/releases/download/v1.0.0/vrfields-quest.apk" target="_blank" rel="noopener noreferrer" class="btn-folio" title="Download standalone APK for Meta Quest"><i class="fa-brands fa-android mr-1"></i> Quest APK</a>
-                <button class="btn-folio" onclick="openReadmeModal('vrfields')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('vrfields')">README</button>
               </div>
             </div>
           </div>
@@ -983,7 +959,7 @@
               <div class="project-actions">
                 <button class="btn-folio btn-folio-primary" onclick="launchLabApp('coassembly')" title="Play directly in browser or Meta Quest"><i class="fa-solid fa-play mr-1"></i> Play Web Demo</button>
                 <a href="https://github.com/addy79/CoAssembly/releases/download/v1.0.0/coassembly-quest.apk" target="_blank" rel="noopener noreferrer" class="btn-folio" title="Download standalone APK for Meta Quest"><i class="fa-brands fa-android mr-1"></i> Quest APK</a>
-                <button class="btn-folio" onclick="openReadmeModal('coassembly')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('coassembly')">README</button>
               </div>
             </div>
           </div>
@@ -993,7 +969,7 @@
         <div class="col-lg-6 mb-4 project-grid-item filter-xr filter-pinned" id="mmlab-vr">
           <div class="project-card">
             <div class="img-wrapper">
-              <img src="/assets/img/mmlab_vr.jpg" alt="MMLabVR Mechanics of Materials Virtual Reality Lab">
+              <img src="/assets/img/mmlab_vr.png" alt="MMLabVR Mechanics of Materials Virtual Reality Lab">
             </div>
             <div class="card-body">
               <div class="d-flex justify-content-between align-items-baseline">
@@ -1015,7 +991,7 @@
               <div class="project-actions">
                 <button class="btn-folio btn-folio-primary" onclick="launchLabApp('mmlabvr')" title="Play directly in browser or Meta Quest"><i class="fa-solid fa-play mr-1"></i> Play Web Demo</button>
                 <a href="https://github.com/addy79/MMLabVR/releases/download/v1.0.0/mmlabvr-quest.apk" target="_blank" rel="noopener noreferrer" class="btn-folio" title="Download standalone APK for Meta Quest"><i class="fa-brands fa-android mr-1"></i> Quest APK</a>
-                <button class="btn-folio" onclick="openReadmeModal('mmlab-vr')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('mmlab-vr')">README</button>
               </div>
             </div>
           </div>
@@ -1025,7 +1001,7 @@
         <div class="col-lg-6 mb-4 project-grid-item filter-xr filter-pinned" id="calc-vr">
           <div class="project-card">
             <div class="img-wrapper">
-              <img src="/assets/img/calc_vr.jpg" alt="CalcVR Multivariable Calculus in 3D VR">
+              <img src="/assets/img/calc_vr.png" alt="CalcVR Multivariable Calculus in 3D VR">
             </div>
             <div class="card-body">
               <div class="d-flex justify-content-between align-items-baseline">
@@ -1034,7 +1010,7 @@
               </div>
               <div class="card-subtitle">3D Spatial Math Visualizer &bull; Tangent Planes &bull; OpenXR</div>
               <p class="card-text">
-                Spatial 3D mathematical visualization laboratory engineered in Godot OpenXR. Allows students and mathematicians to plot arbitrary multi-variable surfaces $z = f(x, y)$, manipulate tangent planes, visualize gradient descent vectors, slice Riemann solids of revolution, and probe 3D divergence and curl vector fields with physical 6-DOF VR controllers.
+                Spatial 3D mathematical visualization laboratory engineered in Godot OpenXR. Allows students and mathematicians to plot arbitrary multi-variable surfaces <i>z</i> = <i>f</i>(<i>x</i>, <i>y</i>), manipulate tangent planes, visualize gradient descent vectors, slice Riemann solids of revolution, and probe 3D divergence and curl vector fields with physical 6-DOF VR controllers.
               </p>
               <div>
                 <span class="badge-tag">Godot</span>
@@ -1047,7 +1023,7 @@
               <div class="project-actions">
                 <button class="btn-folio btn-folio-primary" onclick="launchLabApp('calcvr')" title="Play directly in browser or Meta Quest"><i class="fa-solid fa-play mr-1"></i> Play Web Demo</button>
                 <a href="https://github.com/addy79/vr-calculus/releases/download/v1.0.0/vr-calculus-quest.apk" target="_blank" rel="noopener noreferrer" class="btn-folio" title="Download standalone APK for Meta Quest"><i class="fa-brands fa-android mr-1"></i> Quest APK</a>
-                <button class="btn-folio" onclick="openReadmeModal('calc-vr')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('calc-vr')">README</button>
               </div>
             </div>
           </div>
@@ -1057,7 +1033,7 @@
         <div class="col-lg-6 mb-4 project-grid-item filter-xr filter-pinned" id="vrscent">
           <div class="project-card">
             <div class="img-wrapper">
-              <img src="/assets/img/vrscent_lab.jpg" alt="VRScent Multisensory Science Labs">
+              <img src="/assets/img/vrscent_lab.png" alt="VRScent Multisensory Science Labs">
             </div>
             <div class="card-body">
               <div class="d-flex justify-content-between align-items-baseline">
@@ -1077,7 +1053,7 @@
                 <span class="badge-tag">IoT Hardware</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('vrscent')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('vrscent')">README</button>
               </div>
             </div>
           </div>
@@ -1109,7 +1085,7 @@
                 <span class="badge-tag">Godot</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('early-games')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('early-games')">README</button>
               </div>
             </div>
           </div>
@@ -1137,7 +1113,7 @@
                 <span class="badge-tag">Godot</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('early-games')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('early-games')">README</button>
               </div>
             </div>
           </div>
@@ -1165,7 +1141,7 @@
                 <span class="badge-tag">Godot</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('early-games')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('early-games')">README</button>
               </div>
             </div>
           </div>
@@ -1193,7 +1169,7 @@
                 <span class="badge-tag">Godot</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('early-games')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('early-games')">README</button>
               </div>
             </div>
           </div>
@@ -1221,7 +1197,7 @@
                 <span class="badge-tag">Godot</span>
               </div>
               <div class="project-actions">
-                <button class="btn-folio" onclick="openReadmeModal('early-games')"><i class="fa-brands fa-github mr-1"></i> README.md</button>
+                <button class="btn-folio" onclick="openReadmeModal('early-games')">README</button>
               </div>
             </div>
           </div>
@@ -1231,11 +1207,11 @@
     </div>
   </main>
 
-  <!-- Footer -->
+    <!-- Footer -->
   <footer>
-    <div class="container text-center">
-      <p class="mb-1">&copy; 2024 Asmae El Harti. Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>.</p>
-      <p class="small text-muted mb-0">General Engineer &bull; Mechatronics | Al Akhawayn University in Ifrane</p>
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span>&copy; 2026 Asmae El Harti &middot; Al Akhawayn University in Ifrane</span>
+      <span>Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></span>
     </div>
   </footer>
 
@@ -1244,13 +1220,13 @@
     <div class="search-modal">
       <div class="search-input-wrapper">
         <i class="fa-solid fa-magnifying-glass"></i>
-        <input type="text" id="search-query-input" class="search-input" placeholder="Search projects, tools, timeline, CV..." autocomplete="off">
+        <input type="text" id="search-query-input" class="search-input" placeholder="Search projects, tools, CV..." autocomplete="off">
         <button class="toggle-btn" onclick="closeSearchModal()" style="border:none; padding:0 5px;" title="Close"><i class="fa-solid fa-xmark"></i></button>
       </div>
       <div id="search-results-container" class="search-results"></div>
       <div class="search-footer">
         <span><kbd>Esc</kbd> to close</span>
-        <span>Navigation: Click or Enter</span>
+        <span>Enter to open</span>
       </div>
     </div>
   </div>
@@ -1258,6 +1234,5 @@
   <script src="/assets/js/search.js"></script>
   <script src="/assets/js/readme-data.js"></script>
   <script src="/assets/js/main.js"></script>
-  <script src="/assets/js/kinematics-bg.js"></script>
 </body>
 </html>

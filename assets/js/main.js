@@ -163,7 +163,7 @@ function showToast(message) {
     toast.className = "toast-notice";
     document.body.appendChild(toast);
   }
-  toast.innerHTML = `<i class="fa-solid fa-circle-check mr-2 text-info"></i> ${message}`;
+  toast.innerHTML = `${message}`;
   toast.style.display = "block";
   setTimeout(() => {
     toast.style.display = "none";
@@ -202,35 +202,35 @@ const LAB_APPS = {
     badge: "Godot 4 • WebXR",
     url: "/apps/calcvr/index.html",
     apkUrl: "https://github.com/addy79/vr-calculus/releases/download/v1.0.0/vr-calculus-quest.apk",
-    controls: "🖥️ Desktop: WASD to fly • Right-Click + Drag to rotate • Scroll to zoom | 🥽 Quest: Click 'Enter VR'"
+    controls: "Desktop: WASD to move • Right-Click + Drag to look • Scroll to zoom | Quest: Select 'Enter VR'"
   },
   vrfields: {
     title: "VRFields: Maxwell Vector Engine",
     badge: "GLSL Compute • WebXR",
     url: "/apps/vrfields/index.html",
     apkUrl: "https://github.com/addy79/vrfields/releases/download/v1.0.0/vrfields-quest.apk",
-    controls: "🖥️ Desktop: WASD to fly • Right-Click + Drag to rotate • Click probes | 🥽 Quest: Click 'Enter VR'"
+    controls: "Desktop: WASD to move • Right-Click + Drag to look • Click probes | Quest: Select 'Enter VR'"
   },
   vrmechanics: {
     title: "VRMechanics: Teardown & Inspection",
     badge: "Godot 4 • OpenXR / WebXR",
     url: "/apps/vrmechanics/index.html",
     apkUrl: "https://github.com/addy79/vrmechanics/releases/download/v1.0.0/vrmechanics-quest.apk",
-    controls: "🖥️ Desktop: WASD to fly • Right-Click to look • Click parts to inspect/disassemble | 🥽 Quest: Click 'Enter VR'"
+    controls: "Desktop: WASD to move • Right-Click to look • Click parts to disassemble | Quest: Select 'Enter VR'"
   },
   mmlabvr: {
     title: "MMLabVR: Mechanics of Materials Lab",
     badge: "Godot 4 • 11 Test Benches",
     url: "/apps/mmlabvr/index.html",
     apkUrl: "https://github.com/addy79/MMLabVR/releases/download/v1.0.0/mmlabvr-quest.apk",
-    controls: "🖥️ Desktop: WASD to fly • Right-Click to look • Interact with test rigs | 🥽 Quest: Click 'Enter VR'"
+    controls: "Desktop: WASD to move • Right-Click to look • Interact with test rigs | Quest: Select 'Enter VR'"
   },
   coassembly: {
     title: "CoAssembly: Networked Spatial Lab",
     badge: "Godot 4 • Collaborative CAD",
     url: "/apps/coassembly/index.html",
     apkUrl: "https://github.com/addy79/CoAssembly/releases/download/v1.0.0/coassembly-quest.apk",
-    controls: "🖥️ Desktop: WASD to move • Right-Click to look • Manipulate components | 🥽 Quest: Click 'Enter VR'"
+    controls: "Desktop: WASD to move • Right-Click to look • Manipulate components | Quest: Select 'Enter VR'"
   }
 };
 
@@ -303,12 +303,11 @@ function createLabModalMarkup() {
     <div id="lab-modal-box" class="lab-modal">
       <div class="lab-modal-header">
         <h3 class="lab-modal-title">
-          <span class="pulse-dot"></span>
           <span id="lab-modal-title-text">XRLab</span>
           <span class="badge-tag ml-2" id="lab-modal-badge">WebXR</span>
         </h3>
         <div class="d-flex align-items-center gap-2">
-          <button class="btn-folio" onclick="openLabInNewTab()" title="Open in separate tab (Recommended for Meta Quest Browser full immersion)">
+          <button class="btn-folio" onclick="openLabInNewTab()" title="Open in separate tab for Quest full immersion">
             <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> New Tab
           </button>
           <button class="btn-folio" onclick="toggleLabFullscreen()" title="Toggle full window">
@@ -320,20 +319,15 @@ function createLabModalMarkup() {
         </div>
       </div>
       <div class="lab-modal-ctrls">
-        <span id="lab-modal-controls-text">Desktop: WASD to fly &bull; Right-Click to orbit | Quest: Click "Enter VR"</span>
+        <span id="lab-modal-controls-text">Desktop: WASD to move &bull; Right-Click to look | Quest: Select "Enter VR"</span>
         <span><kbd>Esc</kbd> to exit</span>
       </div>
       <div class="lab-viewport-wrap">
         <iframe id="lab-runner-frame" class="lab-iframe" src="about:blank" allow="xr-spatial-tracking; fullscreen; autoplay; keyboard-map"></iframe>
       </div>
       <div class="lab-secret-banner">
-        <div>
-          <i class="fa-solid fa-server text-success mr-1"></i>
-          <span><strong>Direct Self-Hosted Runtime:</strong> Running directly on addy79.github.io (No external accounts or redirects).</span>
-        </div>
-        <button class="btn-folio" onclick="closeLabRunner()">
-          <i class="fa-solid fa-circle-xmark mr-1"></i> Exit Runner
-        </button>
+        <span class="text-muted">Self-hosted Godot 4 WebAssembly / WebXR build</span>
+        <button class="btn-folio" onclick="closeLabRunner()">Close</button>
       </div>
     </div>
   </div>`;

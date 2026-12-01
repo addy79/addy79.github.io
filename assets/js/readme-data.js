@@ -37,7 +37,7 @@ Pioneer ROV is an autonomous and tethered underwater robotics vehicle engineered
 ## Control Architecture
 The robot maintains vertical equilibrium through a high-frequency discrete Kalman filter fusing accelerometer tilt angles with integrated gyroscope angular rates:
 
-$$\\hat{\\theta}_{k} = \\hat{\\theta}_{k|k-1} + K_k (z_k - H \\hat{\\theta}_{k|k-1})$$
+`θ̂[k] = θ̂[k|k-1] + K_k · (z_k − H · θ̂[k|k-1])`
 
 ### Cascaded PID Control Loop (200 Hz):
 1. **Inner Balance Loop (PD):** High-speed attitude recovery calculating corrective wheel torque from tilt error and angular velocity.
@@ -59,9 +59,9 @@ $$\\hat{\\theta}_{k} = \\hat{\\theta}_{k|k-1} + K_k (z_k - H \\hat{\\theta}_{k|k
 **Chassis Material:** Carbon-fiber plates with CNC-milled 6061 aluminum joint brackets.
 
 ## Kinematics & Trajectory Generation
-- **Analytical Inverse Kinematics:** Solves closed-form joint angles $(\\theta_1, \\theta_2, \\theta_3)$ for any 3D Cartesian foot coordinate $(x, y, z)$ relative to the hip shoulder frame.
+- **Analytical Inverse Kinematics:** Solves closed-form joint angles (θ₁, θ₂, θ₃) for any 3D Cartesian foot coordinate (x, y, z) relative to the hip shoulder frame.
 - **Bézier Curve Foot Gait:** Foot swing trajectories are generated via 12-point parametric Bézier curves:
-$$B(t) = \\sum_{i=0}^{n} \\binom{n}{i} (1-t)^{n-i} t^i P_i, \\quad t \\in [0, 1]$$
+`B(t) = Σ C(n, i) · (1 − t)^(n−i) · t^i · P_i,  t ∈ [0, 1]`
 Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic trotting.
 - **IMU Torso Stabilization:** Real-time roll/pitch attitude compensation using a complementary-filtered IMU to adjust body stance dynamically over uneven terrain.`
   },
@@ -91,9 +91,9 @@ Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic
 
 ## Kinematic Analysis
 - **Forward Kinematics:**
-  $$x = L_1 \\cos(\\theta_1) + L_2 \\cos(\\theta_1 + \\theta_2)$$
-  $$y = L_1 \\sin(\\theta_1) + L_2 \\sin(\\theta_1 + \\theta_2)$$
-  $$z = d_3, \\quad \\phi = \\theta_1 + \\theta_2 + \\theta_4$$
+  `x = L₁ cos(θ₁) + L₂ cos(θ₁ + θ₂)`
+  `y = L₁ sin(θ₁) + L₂ sin(θ₁ + θ₂)`
+  `z = d₃,   φ = θ₁ + θ₂ + θ₄`
 - **Inverse Kinematics:** Closed-form trigonometric solution determining shoulder and elbow angles with dual elbow-up / elbow-down posture branches.
 
 ## Mechanical Hardware
@@ -108,11 +108,11 @@ Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic
     badge: "Field-Oriented Control",
     content: `# STM32 Field-Oriented Control (FOC) Brushless Servo Driver
 **Microcontroller:** STM32 ARM Cortex-M4 running cascaded FOC loops @ 20 kHz
-**Power Stage:** 24V-48V bus, 60A peak, low $R_{DS(on)}$ N-channel MOSFET half-bridges
+**Power Stage:** 24V-48V bus, 60A peak, low R_DS(on) N-channel MOSFET half-bridges
 
 ## Control Pipeline
 1. **Current Sensing:** Low-side inline precision current shunts amplified through differential op-amps; ADC samples synchronized with PWM center-alignment.
-2. **Clarke & Park Transformations:** Converts three-phase stator currents $(I_a, I_b, I_c)$ into rotating $d-q$ frame components $(I_d, I_q)$.
+2. **Clarke & Park Transformations:** Converts three-phase stator currents (I_a, I_b, I_c) into rotating d–q frame components (I_d, I_q).
 3. **Space Vector PWM (SVPWM):** Calculates optimal inverter switching vectors to maximize bus voltage utilization and minimize harmonic acoustic motor noise.
 4. **Encoder Integration:** High-speed SPI interface polling an AS5048A 14-bit magnetic rotary encoder (16,384 counts/revolution).
 
@@ -130,8 +130,8 @@ Ensures zero impact jerk on touchdown and smooth ground clearance during dynamic
 
 ## Cyber-Physical Simulation Bridge
 - **Godot OpenXR Integration:** Streams 3D Cartesian tip coordinates to an OpenXR virtual spatial environment over low-latency UDP sockets (<2 ms loop time).
-- **Force Reflection Algorithm:** When the virtual stylus contacts a simulated surface, the physics engine computes penetration depth $\\delta$ and surface normal $\\hat{n}$. The haptic controller reflects a proportional impedance restoring force:
-$$\\vec{F} = -k \\delta \\hat{n} - b \\vec{v}$$
+- **Force Reflection Algorithm:** When the virtual stylus contacts a simulated surface, the physics engine computes penetration depth δ and surface normal n̂. The haptic controller reflects a proportional impedance restoring force:
+`F = −k · δ · n̂ − b · v`
 - **Texture Emulation:** Modulates micro-sinusoidal torque perturbations to emulate surface roughness (sandpaper, metal, rubber, and glass).`
   },
 
@@ -144,10 +144,10 @@ $$\\vec{F} = -k \\delta \\hat{n} - b \\vec{v}$$
 **Throughput:** Up to 120 picks per minute with synchronized dynamic conveyor tracking
 
 ## Perception & Trajectory Architecture
-- **Overhead Machine Vision:** Industrial camera running OpenCV / TinyML color and geometric contour segmentation. Extracts object center-of-mass $(X, Y)$ and orientation angle $\\psi$.
+- **Overhead Machine Vision:** Industrial camera running OpenCV / TinyML color and geometric contour segmentation. Extracts object center-of-mass (X, Y) and orientation angle ψ.
 - **Conveyor Belt Synchronization:** Reads optical quadrature encoder interrupts from the moving conveyor belt drive shaft to predict workpiece pickup rendezvous points.
 - **Trajectory Planning:** Quintic polynomial motion curves guarantee continuous acceleration and jerk-free travel:
-$$s(t) = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + a_4 t^4 + a_5 t^5$$
+`s(t) = a₀ + a₁t + a₂t² + a₃t³ + a₄t⁴ + a₅t⁵`
 - **End-Effector:** High-flow vacuum venturi suction cup with instantaneous air blow-off release.`
   },
 
@@ -161,7 +161,7 @@ $$s(t) = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + a_4 t^4 + a_5 t^5$$
 
 ## Mechanical Subsystems
 - **Pinch Feeder:** Dual knurled hardened steel rollers driven by a high-torque NEMA 23 stepper with adjustable eccentric clamping tension.
-- **Coaxial Rotary Bending Die:** Center tooling pin with an orbiting eccentric bending pin driven through anti-backlash spur gearing, achieving $0.1^\\circ$ angular resolution.
+- **Coaxial Rotary Bending Die:** Center tooling pin with an orbiting eccentric bending pin driven through anti-backlash spur gearing, achieving 0.1° angular resolution.
 - **Pneumatic Shear Cutter:** Double-acting pneumatic cylinder with guillotine tool steel blade triggered automatically at the end of each programmed wire sequence.
 - **Firmware:** ESP32 embedded G-code interpreter supporting linear feed (\`G1\`), rotary coordinate rotation (\`G0\`), and wire bending angle execution (\`G2/G3\`).`
   },
@@ -222,9 +222,9 @@ $$s(t) = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + a_4 t^4 + a_5 t^5$$
 
 ## 5 Interactive Topics
 1. **Vector Fields:** 3D vector arrow lattices advected on GPU with real-time div & curl probes.
-2. **Divergence & Curl Volume:** Ray-marched volumetric density clouds representing $\\nabla \\cdot \\mathbf{F}$ and $\\nabla \\times \\mathbf{F}$.
-3. **Gradient & Tangent Planes:** Spatial surfaces $z = f(x, y)$ with dynamic level curves and steepest ascent vectors.
-4. **Parametric Surfaces:** GPU-computed $r(u, v)$ meshes with Gaussian and Mean curvature color maps.
+2. **Divergence & Curl Volume:** Ray-marched volumetric density clouds representing ∇ · F and ∇ × F.
+3. **Gradient & Tangent Planes:** Spatial surfaces z = f(x, y) with dynamic level curves and steepest ascent vectors.
+4. **Parametric Surfaces:** GPU-computed r(u, v) meshes with Gaussian and Mean curvature color maps.
 5. **Solids of Revolution:** Dynamic profile revolution around the axis with Riemann cross-section disk slicing.`
   },
 
@@ -239,7 +239,7 @@ $$s(t) = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + a_4 t^4 + a_5 t^5$$
 ## Core Features
 - **Tensile & Compression Testing:** Virtual universal testing machine applying axial loading to standard dogbone specimens with real-time von Mises stress heatmaps.
 - **Torsion Drive Stand:** Angle-of-twist vs applied torque measurement along cylindrical shafts.
-- **Mohr's Circle Stress Transformation:** 3D interactive Mohr's circle showing principal stresses $\\sigma_1, \\sigma_2$ and maximum in-plane shear $\\tau_{\\max}$.
+- **Mohr's Circle Stress Transformation:** 3D interactive Mohr's circle showing principal stresses σ₁, σ₂ and maximum in-plane shear τ_max.
 - **Beam Deflection & Shear Benches:** Point and distributed loading on simply supported and cantilever beams.`
   },
 
@@ -251,10 +251,10 @@ $$s(t) = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + a_4 t^4 + a_5 t^5$$
 **Platform:** Godot Engine & OpenXR (Package: com.example.vrcalculus)
 
 ## Interactive 3D Math Topics
-1. **3D Surface Plotter:** Type any mathematical function $f(x, y)$ to generate smooth 3D surfaces with movable tangent planes and gradient vectors $\\nabla f$.
-2. **Solids of Revolution:** Sweeps profile curves $y = f(x)$ around the coordinate axis with sliding cross-section disks and disk-method volume integration.
+1. **3D Surface Plotter:** Type any mathematical function f(x, y) to generate smooth 3D surfaces with movable tangent planes and gradient vectors ∇f.
+2. **Solids of Revolution:** Sweeps profile curves y = f(x) around the coordinate axis with sliding cross-section disks and disk-method volume integration.
 3. **Spatial Vector Fields:** 3D grid of directional arrows with a handheld probe measuring divergence and curl in real time.
-4. **Parametric Curves:** 3D tube paths $r(t)$ with animated velocity $r'(t)$ and acceleration $r''(t)$ tangent vectors.`
+4. **Parametric Curves:** 3D tube paths r(t) with animated velocity r'(t) and acceleration r''(t) tangent vectors.`
   },
 
   "vrscent": {
@@ -269,7 +269,7 @@ $$s(t) = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + a_4 t^4 + a_5 t^5$$
 1. **Wafting & Vapour Dispersion:** Simulates evaporation and air currents; tracks human exposure in parts-per-million (ppm) comparing wafting vs direct inhalation.
 2. **Medicinal Herb Garden (Pharmacognosy):** 7 medicinal plants (peppermint, lavender, clove, eucalyptus, etc.) with volatile constituent extraction cards.
 3. **Perfumer's Organ:** Formulates top, heart, and base notes according to Raoult's law evaporation curves.
-4. **Forensic Safety Lab:** Demonstrates dangerous situations where olfactory senses fail (deadly odorless carbon monoxide, olfactory fatigue under $H_2S$, and genetic anosmia for cyanide).`
+4. **Forensic Safety Lab:** Demonstrates dangerous situations where olfactory senses fail (deadly odorless carbon monoxide, olfactory fatigue under H₂S, and genetic anosmia for cyanide).`
   },
 
   "coassembly": {
@@ -312,7 +312,7 @@ $$s(t) = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + a_4 t^4 + a_5 t^5$$
 ## Mechanical Architecture
 - **Wave Generator:** Precision elliptical cam bearing assembly inducing an elliptical strain wave.
 - **Flexspline:** Thin-walled, high-yield alloy steel flexible cup with external involute teeth.
-- **Circular Spline:** Rigid internal ring gear featuring 2 additional teeth ($Z_{flex} = 200$, $Z_{circ} = 202$).
+- **Circular Spline:** Rigid internal ring gear featuring 2 additional teeth (Z_flex = 200, Z_circ = 202).
 - **Performance:** Zero backlash, exceptionally high torque density, and coaxial input/output alignment.`
   },
 
@@ -326,8 +326,8 @@ $$s(t) = a_0 + a_1 t + a_2 t^2 + a_3 t^3 + a_4 t^4 + a_5 t^5$$
 
 ## Mathematical Formulation
 The cycloid disk pitch profile is derived from parametric epicycloid equations:
-$$x(\\theta) = R \\cos(\\theta) - R_r \\cos(\\theta + \\psi) - e \\cos((N+1)\\theta)$$
-$$y(\\theta) = R \\sin(\\theta) - R_r \\sin(\\theta + \\psi) - e \\sin((N+1)\\theta)$$
+`x(θ) = R cos(θ) − R_r cos(θ + ψ) − e cos((N + 1)θ)`
+`y(θ) = R sin(θ) − R_r sin(θ + ψ) − e sin((N + 1)θ)`
 
 ## Components
 - Dual counterbalanced 180° out-of-phase cycloidal discs eliminating radial shaft vibrations.
@@ -344,9 +344,9 @@ $$y(\\theta) = R \\sin(\\theta) - R_r \\sin(\\theta + \\psi) - e \\sin((N+1)\\th
 **Degrees of Freedom:** 6 (Heave, Surge, Sway, Pitch, Roll, Yaw)
 
 ## Kinematic Formulation
-Closed-form inverse kinematics solving linear actuator lengths $\\mathbf{l}_i$ from desired platform pose $\\mathbf{T} = [\\mathbf{R} | \\mathbf{p}]$:
-$$\\mathbf{l}_i = \\mathbf{p} + \\mathbf{R} \\mathbf{b}_i - \\mathbf{a}_i$$
-where $\\mathbf{a}_i$ and $\\mathbf{b}_i$ denote base and platform universal joint anchor coordinates.
+Closed-form inverse kinematics solving linear actuator lengths l_i from desired platform pose T = [R | p]:
+`l_i = p + R · b_i − a_i`
+where a_i and b_i denote base and platform universal joint anchor coordinates.
 
 ## Hardware
 - 6 high-precision ball screw linear actuators with closed-loop optical position feedback.
@@ -364,7 +364,7 @@ where $\\mathbf{a}_i$ and $\\mathbf{b}_i$ denote base and platform universal joi
 ## Kinematic Analysis
 - Three actuated parallel arms driven by direct-drive rotary actuators at 120° base separation.
 - Lightweight carbon-fiber tubular parallelogram linkages maintaining planar end-effector orientation:
-$$\\sum (x_i - x)^2 + (y_i - y)^2 + (z_i - z)^2 = L^2$$
+`(x_i − x)² + (y_i − y)² + (z_i − z)² = L²`
 - Up to 150 picks per minute with sub-millimeter positional repeatability.`
   },
 
@@ -377,8 +377,8 @@ $$\\sum (x_i - x)^2 + (y_i - y)^2 + (z_i - z)^2 = L^2$$
 **Payload Capacity:** 3.5 kg at full 650 mm reach.
 
 ## Kinematic Model
-- Complete Denavit-Hartenberg (DH) parameterization table ($a_i, \\alpha_i, d_i, \\theta_i$).
-- Closed-form Pieper's solution for spherical wrist decoupling position $(x, y, z)$ from orientation roll-pitch-yaw $(\\phi, \\theta, \\psi)$.
+- Complete Denavit-Hartenberg (DH) parameterization table (a_i, α_i, d_i, θ_i).
+- Closed-form Pieper's solution for spherical wrist decoupling position (x, y, z) from orientation roll-pitch-yaw (φ, θ, ψ).
 - Actuation: Harmonic drive reduction on axes 1–3 and cycloidal reduction on axes 4–6.`
   },
 
@@ -465,7 +465,7 @@ function createReadmeModalMarkup() {
       </div>
       <div class="readme-modal-body" id="readme-modal-body"></div>
       <div class="readme-modal-footer">
-        <span class="text-muted small"><i class="fa-solid fa-lock text-warning mr-1"></i> Private Repository Documentation &bull; Official README Spec</span>
+        <span class="text-muted small">Technical Documentation</span>
         <button class="btn-folio" onclick="closeReadmeModal()">Close</button>
       </div>
     </div>
@@ -483,11 +483,11 @@ function formatReadmeMarkdown(md) {
   // Simple regex-based markdown parser for headings, code, lists, and bold text
   let html = md
     .replace(/^### (.*$)/gim, '<h4 class="mt-3 mb-2 font-weight-bold">$1</h4>')
-    .replace(/^## (.*$)/gim, '<h3 class="mt-4 mb-2 font-weight-bold text-danger" style="font-size:1.25rem;">$1</h3>')
+    .replace(/^## (.*$)/gim, '<h3 class="mt-4 mb-2 font-weight-bold " style="font-size:1.25rem;">$1</h3>')
     .replace(/^# (.*$)/gim, '<h2 class="mt-2 mb-3 font-weight-bold" style="font-size:1.45rem;">$1</h2>')
     .replace(/\*\*(.*?)\*\*/gim, '<strong>$1</strong>')
     .replace(/\*(.*?)\*/gim, '<em>$1</em>')
-    .replace(/`([^`]+)`/gim, '<code class="px-1 py-0.5 rounded bg-dark-subtle">$1</code>')
+    .replace(/`([^`]+)`/gim, '<code class="px-1 rounded" style="background: var(--global-code-bg-color);">$1</code>')
     .replace(/^\- (.*$)/gim, '<li class="ml-3">$1</li>')
     .replace(/\n\n/gim, '</p><p class="mb-2">');
 

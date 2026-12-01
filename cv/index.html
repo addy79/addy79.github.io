@@ -5,18 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-  <title>Curriculum Vitae | Asmae El Harti</title>
+  <title>Curriculum Vitae — Asmae El Harti</title>
   <meta name="author" content="Asmae El Harti">
-  <meta name="description" content="Curriculum Vitae of Asmae El Harti - General Engineer specialized in Mechatronics.">
+  <meta name="description" content="Curriculum Vitae of Asmae El Harti — General Engineering (Mechatronics) student at Al Akhawayn University in Ifrane.">
 
   <!-- Favicon -->
-  <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23b91c1c'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='700' font-size='13' fill='white'>AE</text></svg>">
 
   <!-- Fonts & Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Roboto+Slab:wght@400;500;700&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
 
   <!-- Custom Styles -->
   <link rel="stylesheet" href="/assets/css/main.css">
@@ -31,14 +30,14 @@
     <nav class="navbar navbar-expand-md fixed-top" role="navigation">
       <div class="container">
         <a class="navbar-brand" href="/">
-          <span class="initials-badge">AEH</span> Asmae El Harti
+          <span class="brand-mark">AE</span> Asmae El Harti
         </a>
 
         <div class="d-flex align-items-center ml-auto order-md-2">
           <button class="search-btn" onclick="openSearchModal()" title="Search portfolio">
             <i class="fa-solid fa-magnifying-glass"></i> <kbd>ctrl k</kbd>
           </button>
-          <button class="toggle-btn" onclick="toggleTheme()" title="Switch Light/Dark/System theme">
+          <button class="toggle-btn" onclick="toggleTheme()" title="Switch Light/Dark theme">
             <i id="theme-toggle-icon" class="fa-solid fa-sun"></i>
           </button>
           <button class="navbar-toggler ml-2" type="button" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -49,19 +48,19 @@
         <div class="collapse navbar-collapse order-md-1" id="navbarNav">
           <ul class="navbar-nav ml-auto">
             <li class="nav-item">
-              <a class="nav-link" href="/">about</a>
+              <a class="nav-link" href="/">About</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="/projects/">projects</a>
+              <a class="nav-link" href="/projects/">Projects</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="/lab/">XRLab</a>
             </li>
             <li class="nav-item active">
-              <a class="nav-link" href="/cv/">cv <span class="sr-only">(current)</span></a>
+              <a class="nav-link" href="/cv/">CV <span class="sr-only">(current)</span></a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="/#contact">contact</a>
+              <a class="nav-link" href="/#contact">Contact</a>
             </li>
           </ul>
         </div>
@@ -72,59 +71,152 @@
   <!-- Main Content -->
   <main class="container mt-4" role="main">
     <div class="post">
-      <header class="post-header d-flex justify-content-between align-items-center flex-wrap">
+      <header class="post-header d-flex justify-content-between align-items-center flex-wrap gap-2">
         <div>
-          <h1 class="post-title">
-            <span class="font-weight-bold">Curriculum</span> Vitae
-          </h1>
-          <p class="desc">Asmae El Harti &bull; General Engineer &bull; Mechatronics</p>
+          <h1 class="post-title">Curriculum Vitae</h1>
+          <p class="desc">Asmae El Harti &middot; General Engineering (Mechatronics) &middot; Ifrane, Morocco</p>
         </div>
-        <div class="mt-2 mt-md-0 d-flex gap-2">
-          <button class="btn-folio btn-folio-primary" onclick="showToast('Official CV PDF is in development — available upon request via a.elharti@aui.ma');" title="CV PDF In Development">
-            <i class="fa-solid fa-file-pdf"></i> CV PDF (In Development)
+        <div>
+          <button class="btn-folio" onclick="showToast('PDF version available upon request via a.elharti@aui.ma');" title="Request CV PDF">
+            <i class="fa-solid fa-file-pdf"></i> PDF on Request
           </button>
         </div>
       </header>
 
       <article>
-        <!-- Contact / Quick Info -->
+        <!-- Quick Info -->
         <div class="cv-section">
-          <div class="row text-center text-md-left mb-4" style="font-size: 0.95rem; color: var(--global-text-color-light);">
+          <div class="row mb-3" style="font-size: 0.9rem; color: var(--global-text-color-light);">
             <div class="col-md-3 mb-2">
-              <i class="fa-solid fa-location-dot mr-1 text-primary"></i> Ifrane, Morocco
+              <i class="fa-solid fa-location-dot mr-1"></i> Ifrane, Morocco
             </div>
             <div class="col-md-3 mb-2">
-              <i class="fa-solid fa-envelope mr-1 text-primary"></i> <a href="mailto:a.elharti@aui.ma">a.elharti@aui.ma</a>
+              <i class="fa-solid fa-envelope mr-1"></i> <a href="mailto:a.elharti@aui.ma">a.elharti@aui.ma</a>
             </div>
             <div class="col-md-3 mb-2">
-              <i class="fa-brands fa-linkedin mr-1 text-primary"></i> <a href="https://www.linkedin.com/in/asmae-el-harti-9b76b2268/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+              <i class="fa-brands fa-linkedin mr-1"></i> <a href="https://www.linkedin.com/in/asmae-el-harti-9b76b2268/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
             <div class="col-md-3 mb-2">
-              <i class="fa-brands fa-github mr-1 text-primary"></i> <a href="https://github.com/addy79" target="_blank" rel="noopener noreferrer">github.com/addy79</a>
+              <i class="fa-brands fa-github mr-1"></i> <a href="https://github.com/addy79" target="_blank" rel="noopener noreferrer">github.com/addy79</a>
             </div>
           </div>
         </div>
 
         <!-- Education -->
         <div class="cv-section">
-          <h3 class="cv-section-title"><i class="fa-solid fa-graduation-cap mr-2"></i> Education</h3>
+          <h2 class="cv-section-title">Education</h2>
 
           <div class="cv-entry">
             <div class="cv-entry-header">
               <span class="cv-entry-title">Al Akhawayn University in Ifrane (AUI)</span>
-              <span class="cv-entry-date">Expected May 2027</span>
+              <span class="cv-entry-date">2023 &ndash; Expected May 2027</span>
             </div>
-            <div class="cv-entry-subtitle">Bachelor of Science in General Engineering (BSGE) &bull; Concentration: Mechatronics &amp; Robotics</div>
+            <div class="cv-entry-subtitle">Bachelor of Science in General Engineering (BSGE) &middot; Concentration: Mechatronics &amp; Robotics</div>
             <ul>
-              <li>Comprehensive engineering curriculum: Kinematics &amp; Dynamics of Mechanisms, Control Systems, Mechanics of Materials, Electronic Circuits, Microcontroller Interfacing, Computer-Aided Design, Fluid Mechanics.</li>
-              <li>Active researcher on cyber-physical digital twin systems under the supervision of Prof. Rachid Lghoul.</li>
+              <li>Core coursework: Kinematics &amp; Dynamics of Mechanisms, Control Systems, Mechanics of Materials, Electronic Circuits, Microcontroller Interfacing, Computer-Aided Design, Fluid Mechanics.</li>
+              <li>Undergraduate researcher on cyber-physical digital twin systems supervised by Prof. Rachid Lghoul.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Leadership & Engineering Roles -->
+        <div class="cv-section">
+          <h2 class="cv-section-title">Leadership &amp; Engineering Experience</h2>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <span class="cv-entry-title">Pioneer ROV &mdash; Underwater Exploration Submersible</span>
+              <span class="cv-entry-date">2023 &ndash; Present (Target: 2027 Challenge)</span>
+            </div>
+            <div class="cv-entry-subtitle">Team Leader &amp; Mechatronics Engineer &middot; Al Akhawayn University Robotics Club</div>
+            <ul>
+              <li>Leading the multidisciplinary engineering team preparing for the 2027 Marine Robotics Challenge.</li>
+              <li>Designed the electrical power distribution system, 6-thruster vector control allocation matrix, tethered RS-485/Ethernet sensor telemetry, and neutral-buoyancy frame architecture.</li>
+            </ul>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <span class="cv-entry-title">Digitwin1 &mdash; Hardware-in-the-Loop Digital Twin</span>
+              <span class="cv-entry-date">2024 &ndash; Present</span>
+            </div>
+            <div class="cv-entry-subtitle">Lead Architect &amp; Developer &middot; Godot / OpenXR &amp; Raspberry Pi</div>
+            <ul>
+              <li>Built a cyber-physical digital twin connecting a 1-DOF physical actuator test stand with an OpenXR spatial simulation in Godot.</li>
+              <li>Implemented a bidirectional UDP telemetry bridge streaming encoder angles, torque setpoints, dynamic joint limits, and software safety interlocks.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Technical Competencies -->
+        <div class="cv-section">
+          <h2 class="cv-section-title">Technical Competencies</h2>
+
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <strong>Mechanical Design &amp; CAD</strong>
+              <p class="text-muted small mb-0">FreeCAD (parametric modeling &amp; kinematic synthesis), SolidWorks, cycloidal reducers, harmonic strain-wave gearing, planetary gearboxes, Stewart hexapod platforms, Delta parallel robots, FDM/resin 3D printing, tolerance stackup.</p>
+            </div>
+            <div class="col-md-6 mb-3">
+              <strong>Embedded &amp; Electronics</strong>
+              <p class="text-muted small mb-0">STM32, ESP32, Raspberry Pi, Arduino, KiCAD, low-latency UDP sockets, CAN, RS-485, UART, SPI, I2C, power distribution boards, oscilloscopes, bench diagnostics.</p>
+            </div>
+            <div class="col-md-6 mb-3">
+              <strong>Spatial Simulation &amp; Graphics</strong>
+              <p class="text-muted small mb-0">Godot 4 (primary engine), Unity, OpenXR, WebXR / WebAssembly, multi-body kinematics, GLSL compute/vector shaders, multi-user network replication.</p>
+            </div>
+            <div class="col-md-6 mb-3">
+              <strong>Programming &amp; Control</strong>
+              <p class="text-muted small mb-0">C, C++, Python, C#, GDScript, JavaScript/TypeScript, Bash, Linux, Git, forward/inverse kinematics (FK/IK), Kalman filtering, PID regulation, Field-Oriented Control (FOC).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Selected Engineering Projects -->
+        <div class="cv-section">
+          <h2 class="cv-section-title">Selected Engineering Projects</h2>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <span class="cv-entry-title">OpenXR Spatial Simulation &amp; WebXR Suite</span>
+              <span class="cv-entry-date">Godot 4 &middot; OpenXR &middot; GLSL</span>
+            </div>
+            <div class="cv-entry-subtitle">Creator &amp; Lead Simulation Engineer</div>
+            <ul>
+              <li><strong>MMLabVR:</strong> 10-chapter Mechanics of Materials virtual laboratory featuring 11 structural test rigs (axial tension, torsion, beam deflection, 3D Mohr's circle).</li>
+              <li><strong>CalcVR:</strong> Multivariable calculus 3D visualizer evaluating arbitrary <i>z</i> = <i>f</i>(<i>x</i>, <i>y</i>) surfaces, tangent planes, vector fields, and solids of revolution.</li>
+              <li><strong>VRMechanics &amp; BrushlessLab:</strong> Mechanical teardown trainer for 5 assemblies and a 3-phase BLDC diagnostic bench (back-EMF, dyno, Hall timing, vibration spectra).</li>
+              <li><strong>VRFields, CoAssembly &amp; VRScent:</strong> Maxwell electromagnetic vector engine, multi-user collaborative spatial workspace, and chemical vapor dispersion simulator.</li>
+            </ul>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <span class="cv-entry-title">Autonomous &amp; Embedded Robotics Systems</span>
+              <span class="cv-entry-date">STM32 &middot; ESP32 &middot; Controls</span>
+            </div>
+            <div class="cv-entry-subtitle">Robotics &amp; Control Firmware</div>
+            <ul>
+              <li>Built a custom STM32 FOC brushless servo driver (SVPWM, AS5048A 14-bit magnetic encoder, inline current sensing, CAN bus) and a two-wheeled inverted pendulum with Kalman filter + 200 Hz cascaded PID.</li>
+              <li>Developed a Flood-Fill micromouse solver, 4-DOF SCARA manipulator, 12-DOF quadruped walking gait controller, 3-DOF force-feedback haptic stylus, vision-guided Delta sorter, and ESP32 CNC 3D wire bender.</li>
+            </ul>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <span class="cv-entry-title">Parametric Mechanism Library</span>
+              <span class="cv-entry-date">FreeCAD &middot; Open-Source CAD</span>
+            </div>
+            <div class="cv-entry-subtitle">Mechanical Design &amp; Kinematic Synthesis</div>
+            <ul>
+              <li>Derived and modeled parametric assemblies from first principles: zero-backlash cycloidal reducers, harmonic strain-wave drives, Stewart hexapod platforms, Delta parallel robots, gearboxes, and turbomachinery cutaways.</li>
             </ul>
           </div>
         </div>
 
         <!-- Languages -->
         <div class="cv-section">
-          <h3 class="cv-section-title"><i class="fa-solid fa-language mr-2"></i> Languages</h3>
+          <h2 class="cv-section-title">Languages</h2>
           <div class="row">
             <div class="col-md-4 mb-2">
               <strong>Arabic:</strong> <span class="text-muted">Native</span>
@@ -138,113 +230,15 @@
           </div>
         </div>
 
-        <!-- Technical Competencies -->
-        <div class="cv-section">
-          <h3 class="cv-section-title"><i class="fa-solid fa-screwdriver-wrench mr-2"></i> Technical Competencies</h3>
-          
-          <div class="row">
-            <div class="col-md-6 mb-3">
-              <strong>Mechanical Design &amp; CAD:</strong>
-              <p class="text-muted small mb-0">FreeCAD (Parametric Modeling &amp; Kinematic Synthesis), SolidWorks, custom cycloidal reducers, harmonic strain-wave gearing, planetary gearboxes, Stewart hexapod platforms, Delta parallel robots, 3D printing (FDM/Resin), press-fits &amp; tolerance stackup.</p>
-            </div>
-            <div class="col-md-6 mb-3">
-              <strong>Embedded &amp; Electronics:</strong>
-              <p class="text-muted small mb-0">Raspberry Pi, Arduino, STM32, ESP32, microcontrollers &amp; SBCs, low-latency UDP sockets, UART, SPI, I2C, hardware-in-the-loop (HIL) telemetry, power distribution boards, oscilloscopes, bench diagnostics.</p>
-            </div>
-            <div class="col-md-6 mb-3">
-              <strong>Spatial Simulation &amp; Game Engines:</strong>
-              <p class="text-muted small mb-0">Godot (preferred engine), Unity, OpenXR, multi-body kinematics, real-time spatial physics, GPU shaders (Maxwell vector fields), multi-user network replication.</p>
-            </div>
-            <div class="col-md-6 mb-3">
-              <strong>Programming &amp; Software Systems:</strong>
-              <p class="text-muted small mb-0">Python, C, C++, C#, GDScript, JavaScript/TypeScript, Bash, Linux, Git, Forward &amp; Inverse Kinematics (FK/IK), PID regulation, BLDC motor diagnostics.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Leadership & Activities -->
-        <div class="cv-section">
-          <h3 class="cv-section-title"><i class="fa-solid fa-users mr-2"></i> Leadership &amp; Engineering Roles</h3>
-
-          <div class="cv-entry">
-            <div class="cv-entry-header">
-              <span class="cv-entry-title">Pioneer ROV &ndash; Underwater Exploration Submersible</span>
-              <span class="cv-entry-date">2023 &ndash; Present (Target: 2027 Challenge)</span>
-            </div>
-            <div class="cv-entry-subtitle">Team Leader &amp; Mechatronics Engineer &bull; Al Akhawayn University Robotics Club</div>
-            <ul>
-              <li>Leading the multidisciplinary engineering team preparing for the 2027 Marine Robotics Challenge.</li>
-              <li>Engineered the electrical power distribution system, 6-thruster vector control allocation matrix, tethered RS-485/Ethernet sensor telemetry, and neutral-buoyancy frame architecture.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Flagship Engineering Projects -->
-        <div class="cv-section">
-          <h3 class="cv-section-title"><i class="fa-solid fa-cubes-stacked mr-2"></i> Flagship Engineering Projects</h3>
-
-          <div class="cv-entry">
-            <div class="cv-entry-header">
-              <span class="cv-entry-title">Digitwin1 &ndash; Cyber-Physical Robotic Actuator Digital Twin</span>
-              <span class="cv-entry-date">Godot &bull; OpenXR &bull; Embedded Hardware</span>
-            </div>
-            <div class="cv-entry-subtitle">Lead Architect &amp; Developer &bull; The Bridge Era</div>
-            <ul>
-              <li>Architected an end-to-end cyber-physical digital twin connecting a 1-DOF physical actuator with an OpenXR spatial simulation in Godot.</li>
-              <li>Engineered a sub-millisecond bidirectional UDP telemetry bridge streaming encoder angles, torque setpoints, dynamic joint limits, and hardware safety interlocks.</li>
-            </ul>
-          </div>
-
-          <div class="cv-entry">
-            <div class="cv-entry-header">
-              <span class="cv-entry-title">OpenXR Spatial Simulation &amp; Scientific Suite</span>
-              <span class="cv-entry-date">Godot &bull; OpenXR &bull; GLSL Compute Shaders</span>
-            </div>
-            <div class="cv-entry-subtitle">Creator &amp; Lead Simulation Engineer &bull; XR Era</div>
-            <ul>
-              <li><strong>MMLabVR:</strong> 10-chapter Mechanics of Materials virtual laboratory featuring 11 structural test benches (axial tension, torsion, beam deflection, 3D Mohr's circle).</li>
-              <li><strong>CalcVR:</strong> Multivariable calculus 3D visualizer evaluating arbitrary $z = f(x, y)$ functions, tangent planes, vector fields, and solids of revolution.</li>
-              <li><strong>VRScent:</strong> Multisensory olfactory science simulator modeling Raoult's law chemical evaporation, wafting plume dynamics, and Wi-Fi scent hardware.</li>
-              <li><strong>VRMechanics &amp; BrushlessLab:</strong> Reverse-engineering teardown trainer for 5 complex machines and 3-phase BLDC diagnostic bench (back-EMF, dyno, Hall timing).</li>
-              <li><strong>VRFields &amp; CoAssembly:</strong> GPU-accelerated Maxwell electromagnetic engine and multi-user networked collaborative spatial workspace.</li>
-            </ul>
-          </div>
-
-          <div class="cv-entry">
-            <div class="cv-entry-header">
-              <span class="cv-entry-title">Parametric Mechanism Suite</span>
-              <span class="cv-entry-date">Parametric CAD &bull; Open-Source Mechanisms</span>
-            </div>
-            <div class="cv-entry-subtitle">Creator &amp; CAD Architect &bull; Mechanical Engineering</div>
-            <ul>
-              <li>Engineered complex mechanical mechanisms from first principles: zero-backlash cycloidal reducers, harmonic strain-wave drives, Stewart hexapod platforms, Delta parallel robots, and dual-spool jet engines.</li>
-              <li>Published open-source parametric assemblies on GitHub with fully constrained sketches and dynamic spreadsheets for scalable manufacturing.</li>
-            </ul>
-          </div>
-
-          <div class="cv-entry">
-            <div class="cv-entry-header">
-              <span class="cv-entry-title">Autonomous &amp; Classical Robotics Systems</span>
-              <span class="cv-entry-date">Embedded C++ &bull; Kinematics &bull; Controls</span>
-            </div>
-            <div class="cv-entry-subtitle">Autonomous Systems Architect &bull; Robotics Era</div>
-            <ul>
-              <li>Engineered two-wheeled inverted pendulum self-balancing robot with discrete Kalman filter pitch estimation and 200 Hz cascaded PID regulation on STM32.</li>
-              <li>Developed micromouse autonomous maze solver with dynamic Flood-Fill pathfinding and IR emitter-phototransistor odometry.</li>
-              <li>Implemented analytical inverse kinematics for 4-DOF SCARA assembly manipulators and 12-DOF quadruped gait locomotion.</li>
-            </ul>
-          </div>
-        </div>
-
       </article>
     </div>
   </main>
 
   <!-- Footer -->
   <footer>
-    <div class="container text-center">
-      <p class="mb-1">&copy; 2024 Asmae El Harti. Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>.</p>
-      <p class="small text-muted mb-0">General Engineer &bull; Mechatronics | Al Akhawayn University in Ifrane</p>
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span>&copy; 2026 Asmae El Harti &middot; Al Akhawayn University in Ifrane</span>
+      <span>Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></span>
     </div>
   </footer>
 
@@ -253,13 +247,13 @@
     <div class="search-modal">
       <div class="search-input-wrapper">
         <i class="fa-solid fa-magnifying-glass"></i>
-        <input type="text" id="search-query-input" class="search-input" placeholder="Search projects, tools, timeline, CV..." autocomplete="off">
+        <input type="text" id="search-query-input" class="search-input" placeholder="Search projects, tools, CV..." autocomplete="off">
         <button class="toggle-btn" onclick="closeSearchModal()" style="border:none; padding:0 5px;" title="Close"><i class="fa-solid fa-xmark"></i></button>
       </div>
       <div id="search-results-container" class="search-results"></div>
       <div class="search-footer">
         <span><kbd>Esc</kbd> to close</span>
-        <span>Navigation: Click or Enter</span>
+        <span>Enter to open</span>
       </div>
     </div>
   </div>
@@ -267,6 +261,5 @@
   <script src="/assets/js/search.js"></script>
   <script src="/assets/js/readme-data.js"></script>
   <script src="/assets/js/main.js"></script>
-  <script src="/assets/js/kinematics-bg.js"></script>
 </body>
 </html>
