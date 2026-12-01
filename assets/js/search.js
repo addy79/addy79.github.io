@@ -316,22 +316,28 @@ const SEARCH_INDEX = [
     keywords: "platformer kinematic physics character controller coyote time godot"
   },
   {
-    title: "Tools of the Trade (Hardware & Software)",
+    title: "Technical Stack (Hardware & Software)",
     category: "Skills",
     url: "/#tools-of-the-trade",
-    keywords: "freecad solidworks kicad arduino raspberry pi stm32 esp32 godot unity python c++"
+    keywords: "freecad solidworks autocad featurecam kicad arduino raspberry pi stm32 esp32 godot unity python c++ git ci/cd"
   },
   {
-    title: "The Obsession Timeline (Age 4 to 23)",
+    title: "The Obsession (4 Eras)",
     category: "About / Journey",
     url: "/#timeline",
     keywords: "eras childhood games robots xr cyber-physical digital twin aui mechatronics"
   },
   {
+    title: "Education & Experience Timeline",
+    category: "Experience",
+    url: "/#experience",
+    keywords: "pioneer rov digital twin aui instructional designer vr developer teaching assistant learning facilitator physics chemistry suleiman psychology robotics tutor python tutor riyad school errachidia graphic designer mini cnc"
+  },
+  {
     title: "Curriculum Vitae",
     category: "CV",
     url: "/cv/",
-    keywords: "education al akhawayn university aui bsge general engineering mechatronics experience"
+    keywords: "education al akhawayn university aui bsge general engineering mechatronics instructional designer vr developer teaching assistant learning facilitator physics chemistry psychology lycee technique errachidia tutor graphic design amazigh arabic french english"
   }
 ];
 
